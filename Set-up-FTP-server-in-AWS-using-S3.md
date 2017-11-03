@@ -1,7 +1,7 @@
 This document explains how to set up an FTP server on an EC2 instance
 that stores data in an S3 bucket.
 
-First, create an S3 bucket. We will use one called `lum-ai-bucket`
+First, create an S3 bucket. We will use one called `clulab-bucket`
 located in `us-west-2`.
 
 Next, launch an EC2 instance, we will use the Amazon Linux AMI 2017.09.0.
@@ -27,7 +27,7 @@ Then configure your AWS credentials. We will store it at `/etc/passwd-s3fs`.
 Make a directory to mount the S3 bucket. We will use `/var/s3ftp`.
 Now mount the bucket into the directory. We don't need to specify the password file manually if we store it in `/etc/passwd-s3fs`, otherwise we need to add `-o passwd_file=<path to password file>`.
 
-    sudo /opt/s3fs/bin/s3fs lum-ai-bucket /var/s3ftp -o allow_other
+    sudo /opt/s3fs/bin/s3fs clulab-bucket /var/s3ftp -o allow_other
 
 Next, install vsftpd and open the configuration file.
 
