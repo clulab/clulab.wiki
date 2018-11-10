@@ -2,6 +2,22 @@ Welcome to the clulab!
 
 Here are some tips/FAQ that might help you catch up with what goes on in the lab.
 
+Qn) What are the names of our servers? 
+Ans (as of Nov 2018): {jenny, amy, river, clara}.cs.arizona.edu
+
+Qn) Why those names?
+Ans: These are all lead female characters in Dr. Who
+
+Qn) How do I login to these servers?
+Ans: They are all firewalled from public internet. Your best bet is to ssh into lectura and then ssh into any of these. Talk to mihai about getting you an account in any of the servers.
+
+Qn) Which server should I use?
+Ans: Depends. Clara is the biggest/strongest beast with around 80 cores and tons of GPU and memory. However for the same reason almost everyone uses it. So if your job is light weight, run it in other servers. If your job is light weight but needs GPU, run it in jenny.
+
+
+
+
+
 Qn) How do I run a terminal in one of the servers, without having to baby sit or can I close my laptop after starting a job, but still want it to run.
 
 Ans: Your one stop shop for all these is [Tmux](https://hackernoon.com/a-gentle-introduction-to-tmux-8d784c404340?gi=e8e4a7d4730c). Tmux is like a virtual terminal that keeps running even after you have detached from it. 
