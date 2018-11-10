@@ -45,3 +45,36 @@ then do
 Qn) Github: how do I make tab fill up my github branch name?
 
 Ans:
+Copy this script to: 
+~/.git-completion.bash
+
+and then add this to your .bash_profile (or maybe .bashrc is prob just as good?)
+(it does some color too, but also the git-completion...
+
+#get highlighting in bash shell
+export CLICOLOR=1
+export LSCOLORS=GxFxCxDxBxegedabagaced
+#export TERM=xterm-256color
+
+
+#to display branch in prompt
+# first, copy scripts/git-completion.bash to ~/.git-completion.bash
+source ~/.git-completion.bash
+if [ "$USER" = "root" ]; then
+  PS1='\e[1;31m[\u@\h \W$(__git_ps1 " (%s)")]\$\e[0m '
+else
+  PS1='\u@\h \w$(__git_ps1 " (%s)")]\$ '
+fi
+
+# enable color support of ls and also add handy aliases
+if [ -x /usr/bin/dircolors ]; then
+    test -r ~/.dircolors && eval "$(dircolors -b ~/.dircolors)" || eval "$(dircolors -b)"
+    alias ls='ls --color'
+    #alias ls='ls --color=auto'
+    #alias dir='dir --color=auto'
+    #alias vdir='vdir --color=auto'
+
+    alias grep='grep --color=auto'
+    alias fgrep='fgrep --color=auto'
+    alias egrep='egrep --color=auto'
+fi
