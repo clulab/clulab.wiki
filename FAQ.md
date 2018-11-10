@@ -3,29 +3,35 @@
 These are qns we usually get from a new student joining the lab. Hope this FAQ that might help you catch up with what goes on in the lab. If you still have questions, feel free to ask anyone. Also if you find answer to it, please do add it here so it helps the progeny.
 
 Qn) What are the names of our servers? 
+
 **Ans:** (as of Nov 2018): {jenny, amy, river, clara}.cs.arizona.edu
 
-<br><br><br>
+<br><br>
 Qn) Why those names?
 
 Ans: These are all lead female characters in Dr. Who . And no, becky's kids are not named after the servers :-D
 
+<br><br>
 Qn) How do I login to these servers?
+
 Ans: They are all firewalled from public internet. Your best bet is to ssh into lectura and then ssh into any of these. Talk to mihai about getting you an account in any of the servers.
 
-
+<br><br>
 
 Qn) SSH-ing every time is a pain. What do I do?
 
-Ans: two options. 1) create [aliases](https://www.hostingadvice.com/how-to/set-command-aliases-linuxubuntudebian/) in your .bashrc + [create](https://serverfault.com/questions/277774/how-to-export-my-sshs-public-key) public-private key pair + export to servers.
-2)ssh [tunnels](https://drupal.star.bnl.gov/STAR/blog/jeromel/creating-ssh-tunnel-linux)
-
+Ans: two options. 
+- create [aliases](https://www.hostingadvice.com/how-to/set-command-aliases-linuxubuntudebian/) in your .bashrc + [create](https://serverfault.com/questions/277774/how-to-export-my-sshs-public-key) public-private key pair + export to servers.
+- ssh [tunnels](https://drupal.star.bnl.gov/STAR/blog/jeromel/creating-ssh-tunnel-linux)
+<br><br>
 Qn) Which server should I use?
+
 Ans: Depends. Clara is our biggest/strongest beast with around 80 cores and tons of GPU and memory. However for the same reason almost everyone uses it. So if your job is light weight, run it in other servers. If your job is light weight but needs GPU, run it in jenny.
 
 
 
 Qn) I keep seeing Kate when i type PWD on these servers. What is Kate?
+
 Ans: Kate is the name of the file system that is reflected/mounted in all of these servers. So if you create a file in one of the servers, it will be visible in all the others in the same location.
 
 
@@ -34,7 +40,7 @@ Qn) How do I run a terminal in one of the servers, without having to baby sit or
 
 Ans: Your one stop shop for all these is [Tmux](https://hackernoon.com/a-gentle-introduction-to-tmux-8d784c404340?gi=e8e4a7d4730c). Tmux is like a virtual terminal that keeps running even after you have detached from it. 
 
-If you don't have time to read the entire documentatin, here are some easy commands.
+If you don't have time to read the entire documentation, here are some easy commands.
 
 login to server.
 command line type : `tmux`
@@ -47,68 +53,85 @@ So later/say you lost your internet connection/want to check what happened to th
 `tmux ls` (which will show you list of all currently running tmux terminal sessions)
 then do 
 `tmux attach -t 0` (where 0 is the terminal number)
-
+<br><br>
 Qn) How do I push my code from my laptop/desktop to one of the servers?
+
 Ans: two options
 1) push to github from your laptop. Then go to server pull it down.
 2) [rsync](https://rsync.samba.org/)
-
+<br><br>
 Qn) No, but I just want to move one big file from server to my laptop. It won't fit in github.
+
 Ans: [SCP](https://haydenjames.io/linux-securely-copy-files-using-scp/) it to lectura from our server. Then from lectura to your machine/laptop. Here are some examples:
 
 Sample scp command from jenny to lectura:
 scp afp_eng_199405.xml.gz  mithunpaul@lectura.cs.arizona.edu:/home/mithunpaul/junk/
 
-
+<br><br>
 Qn) how to  scp from lectura to laptop 
 
 From your laptop type: 
 scp mithunpaul@lectura.cs.arizona.edu:/home/12JSfunctions.js /Users/mithun/Desktop/junk/
 note:the path in lectura needs to be exact
 
+<br><br>
 Qn) While in a github folder, how do I find out which branch I am in, or I forgot the exact name of the new branch, can I do autocomplete by just pressing tab?
 
 Ans: Check out [this](https://github.com/git/git/blob/master/contrib/completion/git-completion.bash) great resource and follow the instructions.
 
+<br><br>
 Qn) What is the memory limit I can utilize in these servers?
+
 Ans: Be nice. Look who all are using a given particular server. If lots of people are using it (usually happens on clara) , switch to a low load one. A good thumb rule is to make sure none of your jobs ever exceed 50% of the available memory/RAM of a server.
 
+<br><br>
 Qn) How do I find out how much memory my jobs are using? How do I find out what other jobs/who all are running them in a given server?
+
 Ans: type top/htop
 
-
+<br><br>
 Qn)What is the maximum hard disk space I can use in a server?
-Ans: Again, be nice. While we have tera bytes of space, we recommend you moving the data you don't use into /data1/home folder of each of the servers. Note that unlike Kate, this folder is not replicated in all the servers.
 
-QN) I keep hearing about ODIN. What is it? Do we follow norse mythology?
+Ans: Again, be nice. While we have tera bytes of space, we recommend you moving the data you don't use into /data1/home folder of each of the servers. Note that unlike Kate, this folder is not replicated in all the servers.
+<br><br>
+Qn) I keep hearing about ODIN. What is it? Do we follow norse mythology?
 
 Ans: Well, with all due respect to ODIN'S runes, [ODIN](https://github.com/clulab/processors/wiki/ODIN-(Open-Domain-INformer)) for us is a great rule based information extraction system which was developed in house by the (great?) Marco and Gus :-)
-
+<br><br>
 Qn) I quickly want to find out what the POS tags or syntactic parse of a given sentence is. How do I do that?
+
 Ans: Odin has a web [interface](http://agathon.sista.arizona.edu:8080/odinweb/open/submit), known as open domain rule visualizer. Paste your text in the text box, pick any rule rule set (doesn't matter/extra info), click submit. 
+
+<br><br>
 
 Qn) I keep hearing about Processors. What is it?
 
 Ans: [Processors](https://github.com/clulab/processors) is yet another in-house package/tool/umbrella, which contains tons of most of the cutting edge parsers, including ODIN. 
 
+<br><br>
 Qn) What language do you guys code in?
-Ans: Well, depends. Most of our heavy weight stuff (including Processors) are in Scala. But we usually use Python for its quick turn around time and support/compatibility with many of the open source code bases.
 
+Ans: Well, depends. Most of our heavy weight stuff (including Processors) are in Scala. But we usually use Python for its quick turn around time and support/compatibility with many of the open source code bases.
+<br><br>
 Qn) What Deep Learning frameworks do you use?
 Ans: DyNet or PyTorch. We have used Keras and/or Tensor flow in the past.
-
+<br><br>
 Qn) What IDE do you recommend?
-Ans: PyCharm for Python and IntelliJIDEA for Scala.
 
+Ans: PyCharm for Python and IntelliJIDEA for Scala.
+<br><br>
 Qn) I don't know X command in linux. What do I do?
+
 Ans: man X
 or as usual google is your answer.
-
+<br><br>
 Qn) How do I install packages that I need to run for python. Do I have to install it in the home folder?
+
 Ans: Welcome Conda/Anaconda[https://www.anaconda.com/]. Its an environment platform which lets you customize what all packages you need to run a given task. 
-
+<br><br>
 Qn) But what if I need to run my code, with all the packages in a different operating system.
-Ans: Refer [Docker](https://www.docker.com/) or [Singularity](https://singularity.lbl.gov/user-guide)
 
+Ans: Refer [Docker](https://www.docker.com/) or [Singularity](https://singularity.lbl.gov/user-guide)
+<br><br>
 Qn) But I need more resources than can be delivered by our servers. What option do I have?
 Ans: Our university has a huge cluster called hpc [https://it.arizona.edu/service/high-performance-computing]. Talk to mihai, we usually get some free hours on it. If that also doesn't help, amazon web services is probably your best bet.
