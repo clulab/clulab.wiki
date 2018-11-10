@@ -4,7 +4,8 @@ These are qns we usually get from a new student joining the lab. Hope this FAQ t
 
 Qn) What are the names of our servers? 
 
-Ans: (as of Nov 2018): {jenny, amy, river, clara}.cs.arizona.edu
+**Ans:** (as of Nov 2018): {jenny, amy, river, clara}.cs.arizona.edu
+
 
 Qn) Why those names?
 
