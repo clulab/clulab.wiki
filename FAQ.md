@@ -70,12 +70,15 @@ Ans: two options
 
 Ans: [SCP](https://haydenjames.io/linux-securely-copy-files-using-scp/) it to lectura from our server. Then from lectura to your machine/laptop. Here are some examples:
 
-to scp from jenny to lectura: `scp afp_eng_199405.xml.gz  mithunpaul@lectura.cs.arizona.edu:/home/mithunpaul/junk/`
+to scp from jenny to lectura: 
+
+`scp afp_eng_199405.xml.gz  mithunpaul@lectura.cs.arizona.edu:/home/mithunpaul/junk/`
 
 <br><br>
-Qn) Now how do I scp from lectura to my laptop 
+Qn) Now how do I scp from lectura to my laptop ?
 
-From your laptop command line type: `scp mithunpaul@lectura.cs.arizona.edu:/home/12JSfunctions.js /Users/mithun/Desktop/junk/`
+From your laptop command line type: 
+`scp mithunpaul@lectura.cs.arizona.edu:/home/12JSfunctions.js /Users/mithun/Desktop/junk/`
 
 note:the path in lectura needs to be exact.
 
