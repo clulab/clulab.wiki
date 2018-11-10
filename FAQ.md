@@ -102,10 +102,11 @@ Ans: type `top/htop`
 Qn)What is the maximum hard disk space I can use in a server?
 
 Ans: Again, be nice. While we have tera bytes of space, we recommend you moving the data you don't use regularly into /data1/home folder of each of the servers. Note that unlike Kate, this folder is not replicated in all the servers. Also do note that most of the big corpora (like Gigaword, Glove etc) are already available on Kate at:`/data/nlp/corpora`
-<br><br>
-Qn) I keep hearing about ODIN. What is it? Do we follow norse mythology?
 
-Ans: Well, with all due respect to ODIN'S runes, [ODIN](https://github.com/clulab/processors/wiki/ODIN-(Open-Domain-INformer)) for us is a great rule based information extraction system which was developed in house by the (great?) Marco and Gus :-)
+<br><br>
+Qn) I keep hearing about ODIN. What is it? Do I have to learn norse mythology?
+
+Ans: Well, with all due respect to [Odin's runes] (https://norse-mythology.org/tales/odins-discovery-of-the-runes/), [ODIN](https://github.com/clulab/processors/wiki/ODIN-(Open-Domain-INformer)) for us is a great rule based information extraction system which was developed in house by the (great?) Marco and Gus :-)
 <br><br>
 Qn) I quickly want to find out what the POS tags or syntactic parse of a given sentence is. How do I do that?
 
