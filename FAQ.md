@@ -83,6 +83,8 @@ From your laptop command line type:
 
 note: the path in lectura needs to be exact.
 
+note2: lectura might have a maximum file size limit.
+
 <br><br>
 **Qn) While in a github folder, how do I find out which branch I am in, or I forgot the exact name of the new branch, can I do autocomplete by just pressing tab?**
 
