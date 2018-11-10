@@ -23,6 +23,11 @@ Ans: Depends. Clara is our biggest/strongest beast with around 80 cores and tons
 
 
 
+Qn) I keep seeing Kate when i type PWD on these servers. What is Kate?
+Ans: Kate is the name of the file system that is reflected/mounted in all of these servers. So if you create a file in one of the servers, it will be visible in all the others in the same location.
+
+
+
 Qn) How do I run a terminal in one of the servers, without having to baby sit or can I close my laptop after starting a job, but still want it to run.
 
 Ans: Your one stop shop for all these is [Tmux](https://hackernoon.com/a-gentle-introduction-to-tmux-8d784c404340?gi=e8e4a7d4730c). Tmux is like a virtual terminal that keeps running even after you have detached from it. 
@@ -53,4 +58,11 @@ Ans: SCP it to lectura from server. Then from lectura to your machine. Here are 
 Qn) While in a github folder, how do I find out which branch I am in, or I forgot the exact name of the new branch, can I do autocomplete by just pressing tab?
 
 Ans: Check out [this](https://github.com/git/git/blob/master/contrib/completion/git-completion.bash) great resource and follow the instructions.
+
+Qn) What is the memory limit I can utilize in these servers?
+Ans: Be nice. Look who all are using a given particular server. If lots of people are using it (usually happens on clara) , switch to a low load one. A good thumb rule is to make sure none of your jobs ever exceed 50% of the available memory/RAM of a server.
+
+Qn) How do I find out how much memory my jobs are using? How do I find out what other jobs/who all are running them in a given server?
+Ans: type top/htop
+
 
