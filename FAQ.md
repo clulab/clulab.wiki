@@ -27,7 +27,7 @@ Ans: two options.
 <br><br>
 **Qn) Which server should I use?**
 
-Ans: Depends. Clara is our biggest/strongest beast with around 80 cores and tons of GPU and memory. However for the same reason almost everyone uses it. So if your job is light weight, run it in other servers. If your job is light weight but needs GPU, run it in jenny.
+Ans: Depends. Clara is our biggest/strongest beast with around 80 cores and tons of GPU and memory/RAM. However for the same reason almost everyone uses it. So if your job is light weight, run it in other servers. If your job is light weight but needs GPU, run it in jenny.
 
 
 <br><br>
@@ -99,14 +99,14 @@ Ans: Be nice. Look who all are using a given particular server. If lots of peopl
 Ans: type `top/htop`
 
 <br><br>
-**Qn)What is the maximum hard disk space I can use in a server?**
+**Qn) What is the maximum hard disk space I can use in a server?**
 
-Ans: Again, be nice. While we have tera bytes of space, we recommend you moving the data you don't use regularly into /data1/home folder of each of the servers. Note that unlike Kate, this folder is not replicated in all the servers. Also do note that most of the big corpora (like Gigaword, Glove etc) are already available on Kate at:`/data/nlp/corpora`
+Ans: Again, be nice. While we have tera bytes of space, we recommend you moving the data you don't use regularly into `/data1/home` folder of each of the servers. Note that unlike your home directory on Kate (`/work/username`) , this folder is not replicated in all the servers. Also do note that most of the big corpora (like Gigaword, Glove etc) are already available on Kate at: `/data/nlp/corpora`
 
 <br><br>
 **Qn) I keep hearing about ODIN. What is it? Do I have to learn norse mythology?**
 
-Ans: Well, with all due respect to Odin's [runes](https://norse-mythology.org/tales/odins-discovery-of-the-runes/), [ODIN](https://github.com/clulab/processors/wiki/ODIN-(Open-Domain-INformer)) for us is a great rule based information extraction system which was developed in house by the (great?) Marco and Gus :-)
+Ans: Well, with all due respect to [Odin's runes](https://norse-mythology.org/tales/odins-discovery-of-the-runes/), [ODIN](https://github.com/clulab/processors/wiki/ODIN-(Open-Domain-INformer)) for us is a great rule based information extraction system which was developed in house by the (great?) Marco and Gus :-)
 
 <br><br>
 **Qn) I quickly want to find out what the POS tags or syntactic parse of a given sentence is. How do I do that?**
@@ -126,22 +126,25 @@ Ans: Well, depends. Most of our heavy weight stuff (including Processors) are in
 <br><br>
 
 **Qn) What Deep Learning frameworks do you use?**
-Ans: DyNet or PyTorch. We have used Keras and/or Tensor flow in the past.
+
+Ans:  We have used Keras and/or Tensorflow in the past. However, we now recommend DyNet or PyTorch.
 <br><br>
 
 **Qn) What IDE do you recommend?**
 
-Ans: PyCharm for Python and IntelliJIDEA for Scala.
+Ans: `PyCharm` for Python and `IntelliJIDEA` for Scala. Unless you just want to go commando. Then `Emacs` or `Vim` is your buddy.
 <br><br>
 
 **Qn) I don't know X command in linux. What do I do?**
 
-Ans: type `man X` on the command line. or as you know google is the answer to life universe and everything, (after 42).
+Ans: type `man X` on the command line. or as you know google is the answer to life universe and everything (after 42).
 <br><br>
 
-**Qn) How do I install packages that I need to run for python. Do I have to install it in the home folder?**
+**Qn) I have to install n packages that I need to run for python. Do I have to install it in the home folder?**
 
-Ans: Welcome Conda/Anaconda[https://www.anaconda.com/]. Its an environment platform which lets you customize what all packages you need to run a given task. 
+Ans: Welcome (Conda/Anaconda)[https://www.anaconda.com/]. Its an environment platform which lets you customize what all packages you need to run a given task. 
+
+Note: for all practical purposes you just need a miniconda. Can save some space that way.
 <br><br>
 **Qn) But what if I need to run my code, with all the packages in a different operating system.**
 
