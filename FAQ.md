@@ -101,12 +101,12 @@ Ans: type `top/htop`
 <br><br>
 **Qn) What is the maximum hard disk space I can use in a server?**
 
-Ans: Again, be nice. While we have tera bytes of space, we recommend you moving the data you don't use regularly into `/data1/home` folder of each of the servers. Note that unlike your home directory on Kate (`/work/username`) , this folder is not replicated in all the servers. Also do note that most of the big corpora (like Gigaword, Glove etc) are already available on Kate at: `/data/nlp/corpora`
+Ans: Again, be nice. While we have tera bytes of space, we recommend you moving the data you don't use regularly into `/data1/home` folder of each of the servers. Note that unlike your home directory on Kate (`/work/username`) , this folder is not replicated in all the servers. Also do note that most of the big corpora (like Gigaword, Glove etc) are already available on Kate at:`/data/nlp/corpora`
 
 <br><br>
 **Qn) I keep hearing about ODIN. What is it? Do I have to learn norse mythology?**
 
-Ans: Well, with all due respect to [Odin's runes](https://norse-mythology.org/tales/odins-discovery-of-the-runes/), [ODIN](https://github.com/clulab/processors/wiki/ODIN-(Open-Domain-INformer)) for us is a great rule based information extraction system which was developed in house by the (great?) Marco and Gus :-)
+Ans: Well, with all due respect to [Odin's runes](https://norse-mythology.org/tales/odins-discovery-of-the-runes/), [ODIN](https://github.com/clulab/processors/wiki/ODIN-(Open-Domain-INformer)) for us is a rule based information extraction system which was developed in house by the (great?) Marco and Gus :-)
 
 <br><br>
 **Qn) I quickly want to find out what the POS tags or syntactic parse of a given sentence is. How do I do that?**
@@ -142,7 +142,7 @@ Ans: type `man X` on the command line. or as you know google is the answer to li
 
 **Qn) I have to install n packages that I need to run for python. Do I have to install it in the home folder?**
 
-Ans: Welcome (Conda/Anaconda)[https://www.anaconda.com/]. Its an environment platform which lets you customize what all packages you need to run a given task. 
+Ans: Welcome [Conda/Anaconda](https://www.anaconda.com/). Its an environment which lets you customize what all packages you need to run a given task. 
 
 Note: for all practical purposes you just need a miniconda. Can save some space that way.
 <br><br>
