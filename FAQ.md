@@ -13,10 +13,13 @@ Ans: These are all lead female characters in Dr. Who
 Qn) How do I login to these servers?
 Ans: They are all firewalled from public internet. Your best bet is to ssh into lectura and then ssh into any of these. Talk to mihai about getting you an account in any of the servers.
 
+Qn) SSH-ing every time is a pain. What do I do?
+
+Ans: two options. 1) create [aliases](https://www.hostingadvice.com/how-to/set-command-aliases-linuxubuntudebian/) in your .bashrc + [create](https://serverfault.com/questions/277774/how-to-export-my-sshs-public-key) public-private key pair + export to servers.
+2)ssh [tunnels](https://drupal.star.bnl.gov/STAR/blog/jeromel/creating-ssh-tunnel-linux)
+
 Qn) Which server should I use?
 Ans: Depends. Clara is our biggest/strongest beast with around 80 cores and tons of GPU and memory. However for the same reason almost everyone uses it. So if your job is light weight, run it in other servers. If your job is light weight but needs GPU, run it in jenny.
-
-
 
 
 
@@ -39,3 +42,6 @@ then do
 `tmux attach -t 0` (where 0 is the terminal number)
 
 
+Qn) Github: how do I make tab fill up my github branch name?
+
+Ans:
