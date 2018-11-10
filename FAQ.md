@@ -75,7 +75,7 @@ to scp from jenny to lectura:
 `scp afp_eng_199405.xml.gz  mithunpaul@lectura.cs.arizona.edu:/home/mithunpaul/junk/`
 
 <br><br>
-Qn) Now how do I scp from lectura to my laptop ?
+**Qn) Now how do I scp from lectura to my laptop ?**
 
 From your laptop command line type: 
 
@@ -84,64 +84,69 @@ From your laptop command line type:
 note: the path in lectura needs to be exact.
 
 <br><br>
-Qn) While in a github folder, how do I find out which branch I am in, or I forgot the exact name of the new branch, can I do autocomplete by just pressing tab?
+**Qn) While in a github folder, how do I find out which branch I am in, or I forgot the exact name of the new branch, can I do autocomplete by just pressing tab?**
 
 Ans: Check out [this](https://github.com/git/git/blob/master/contrib/completion/git-completion.bash) great resource and follow the instructions.
 
 <br><br>
-Qn) What is the memory limit I can utilize in these servers?
+**Qn) What is the memory limit I can utilize in these servers?**
 
 Ans: Be nice. Look who all are using a given particular server. If lots of people are using it (usually happens on clara) , switch to a low load one. A good thumb rule is to make sure none of your jobs ever exceed 50% of the available memory/RAM of a server.
 
 <br><br>
-Qn) How do I find out how much memory my jobs are using? How do I find out what other jobs/who all are running them in a given server?
+**Qn) How do I find out how much memory my jobs are using? How do I find out what other jobs/who all are running them in a given server?**
 
 Ans: type `top/htop`
 
 <br><br>
-Qn)What is the maximum hard disk space I can use in a server?
+**Qn)What is the maximum hard disk space I can use in a server?**
 
 Ans: Again, be nice. While we have tera bytes of space, we recommend you moving the data you don't use regularly into /data1/home folder of each of the servers. Note that unlike Kate, this folder is not replicated in all the servers. Also do note that most of the big corpora (like Gigaword, Glove etc) are already available on Kate at:`/data/nlp/corpora`
 
 <br><br>
-Qn) I keep hearing about ODIN. What is it? Do I have to learn norse mythology?
+**Qn) I keep hearing about ODIN. What is it? Do I have to learn norse mythology?**
 
-Ans: Well, with all due respect to [Odin's runes] (https://norse-mythology.org/tales/odins-discovery-of-the-runes/), [ODIN](https://github.com/clulab/processors/wiki/ODIN-(Open-Domain-INformer)) for us is a great rule based information extraction system which was developed in house by the (great?) Marco and Gus :-)
+Ans: Well, with all due respect to Odin's [runes](https://norse-mythology.org/tales/odins-discovery-of-the-runes/), [ODIN](https://github.com/clulab/processors/wiki/ODIN-(Open-Domain-INformer)) for us is a great rule based information extraction system which was developed in house by the (great?) Marco and Gus :-)
+
 <br><br>
-Qn) I quickly want to find out what the POS tags or syntactic parse of a given sentence is. How do I do that?
+**Qn) I quickly want to find out what the POS tags or syntactic parse of a given sentence is. How do I do that?**
 
 Ans: Odin has a web [interface](http://agathon.sista.arizona.edu:8080/odinweb/open/submit), known as open domain rule visualizer. Paste your text in the text box, pick any rule rule set (doesn't matter/extra info), click submit. 
 
 <br><br>
 
-Qn) I keep hearing about Processors. What is it?
+**Qn) I keep hearing about Processors. What is it?**
 
 Ans: [Processors](https://github.com/clulab/processors) is yet another in-house package/tool/umbrella, which contains tons of most of the cutting edge parsers, including ODIN. 
 
 <br><br>
-Qn) What language do you guys code in?
+**Qn) What language do you guys code in?**
 
 Ans: Well, depends. Most of our heavy weight stuff (including Processors) are in Scala. But we usually use Python for its quick turn around time and support/compatibility with many of the open source code bases.
 <br><br>
-Qn) What Deep Learning frameworks do you use?
+
+**Qn) What Deep Learning frameworks do you use?**
 Ans: DyNet or PyTorch. We have used Keras and/or Tensor flow in the past.
 <br><br>
-Qn) What IDE do you recommend?
+
+**Qn) What IDE do you recommend?**
 
 Ans: PyCharm for Python and IntelliJIDEA for Scala.
 <br><br>
-Qn) I don't know X command in linux. What do I do?
 
-Ans: man X
-or as usual google is your answer.
+**Qn) I don't know X command in linux. What do I do?**
+
+Ans: type `man X` on the command line. or as you know google is the answer to life universe and everything, (after 42).
 <br><br>
-Qn) How do I install packages that I need to run for python. Do I have to install it in the home folder?
+
+**Qn) How do I install packages that I need to run for python. Do I have to install it in the home folder?**
 
 Ans: Welcome Conda/Anaconda[https://www.anaconda.com/]. Its an environment platform which lets you customize what all packages you need to run a given task. 
 <br><br>
-Qn) But what if I need to run my code, with all the packages in a different operating system.
+**Qn) But what if I need to run my code, with all the packages in a different operating system.**
 
 Ans: Refer [Docker](https://www.docker.com/) or [Singularity](https://singularity.lbl.gov/user-guide)
 <br><br>
-Qn) But I need more resources than can be delivered by our servers. What option do I have?
+
+**Qn) But I need more resources than can be delivered by our servers. What option do I have?**
 Ans: Our university has a huge cluster called hpc [https://it.arizona.edu/service/high-performance-computing]. Talk to mihai, we usually get some free hours on it. If that also doesn't help, amazon web services is probably your best bet.
