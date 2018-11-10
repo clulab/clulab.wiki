@@ -8,10 +8,12 @@ Ans: (as of Nov 2018): {jenny, amy, river, clara}.cs.arizona.edu
 
 Qn) Why those names?
 
-Ans: These are all lead female characters in Dr. Who
+Ans: These are all lead female characters in Dr. Who . And no, becky's kids are not named after the servers :-D
 
 Qn) How do I login to these servers?
 Ans: They are all firewalled from public internet. Your best bet is to ssh into lectura and then ssh into any of these. Talk to mihai about getting you an account in any of the servers.
+
+
 
 Qn) SSH-ing every time is a pain. What do I do?
 
@@ -66,3 +68,10 @@ Qn) How do I find out how much memory my jobs are using? How do I find out what 
 Ans: type top/htop
 
 
+
+QN) I keep hearing about ODIN. What is it? Do we follow norse mythology?
+
+Ans: Well, with all due respect to ODIN'S runes, Odin for us is a great rule based pattern recognition system which was developed in house by the (great?) Marco and Gus :-)
+
+Qn) I quickly want to find out what the POS tags or syntactic parse of a given sentence is. How do I do that?
+Ans: Odin has a web [interface](http://agathon.sista.arizona.edu:8080/odinweb/open/submit), known as open domain rule visualizer. Paste your text in the text box, pick any rule rule set (doesn't matter/extra info), click submit. 
