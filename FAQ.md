@@ -71,7 +71,17 @@ Ans: type top/htop
 
 QN) I keep hearing about ODIN. What is it? Do we follow norse mythology?
 
-Ans: Well, with all due respect to ODIN'S runes, Odin for us is a great rule based pattern recognition system which was developed in house by the (great?) Marco and Gus :-)
+Ans: Well, with all due respect to ODIN'S runes, [ODIN](https://github.com/clulab/processors/wiki/ODIN-(Open-Domain-INformer)) for us is a great rule based information extraction system which was developed in house by the (great?) Marco and Gus :-)
 
 Qn) I quickly want to find out what the POS tags or syntactic parse of a given sentence is. How do I do that?
 Ans: Odin has a web [interface](http://agathon.sista.arizona.edu:8080/odinweb/open/submit), known as open domain rule visualizer. Paste your text in the text box, pick any rule rule set (doesn't matter/extra info), click submit. 
+
+Qn) I keep hearing about Processors. What is it?
+
+Ans: [Processors](https://github.com/clulab/processors) is yet another in-house package/tool/umbrella, which contains tons of most of the cutting edge parsers, including ODIN. 
+
+Qn) What language do you guys code in?
+Ans: Well, depends. Most of our heavy weight stuff (including Processors) are in Scala. But we usually use Python for its quick turn around time and support/compatibility with many of the open source code bases.
+
+Qn) What Deep Learning frameworks do you use?
+Ans: DyNet or PyTorch. We have used Keras and/or Tensor flow in the past.
