@@ -38,7 +38,7 @@ Ans: Kate is the name of the file system that is reflected/mounted in all of the
 
 <br><br>
 
-**Qn) How do I run a terminal in one of the servers, without having to baby sit or can I close my laptop after starting a job, but still want it to run.**
+**Qn) How do I run a terminal in one of the servers, without having to baby sit or How do I close my laptop after starting a job, but I still want it to run?**
 
 Ans: Your one stop shop for all these is [Tmux](https://hackernoon.com/a-gentle-introduction-to-tmux-8d784c404340?gi=e8e4a7d4730c). Tmux is like a virtual terminal that keeps running even after you have detached from it. 
 
