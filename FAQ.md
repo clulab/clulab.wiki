@@ -2,41 +2,42 @@
 
 These are qns we usually get from a new student joining the lab. Hope this FAQ that might help you catch up with what goes on in the lab. If you still have questions, feel free to ask anyone. Also if you find answer to it, please do add it here so it helps the progeny.
 
-Qn) What are the names of our servers? 
+**Qn) What are the names of our servers?** 
 
-**Ans:** (as of Nov 2018): {jenny, amy, river, clara}.cs.arizona.edu
+Ans (as of Nov 2018): {jenny, amy, river, clara}.cs.arizona.edu
 
 <br><br>
-Qn) Why those names?
+**Qn) Why those names?**
 
 Ans: These are all lead female characters in Dr. Who . And no, becky's kids are not named after the servers :-D
 
 <br><br>
-Qn) How do I login to these servers?
+**Qn) How do I login to these servers?**
 
 Ans: They are all firewalled from public internet. Your best bet is to ssh into lectura and then ssh into any of these. Talk to mihai about getting you an account in any of the servers.
 
 <br><br>
 
-Qn) SSH-ing every time is a pain. What do I do?
+**Qn) SSH-ing every time is a pain. What do I do?**
 
 Ans: two options. 
 - create [aliases](https://www.hostingadvice.com/how-to/set-command-aliases-linuxubuntudebian/) in your .bashrc + [create](https://serverfault.com/questions/277774/how-to-export-my-sshs-public-key) public-private key pair + export to servers.
 - ssh [tunnels](https://drupal.star.bnl.gov/STAR/blog/jeromel/creating-ssh-tunnel-linux)
 <br><br>
-Qn) Which server should I use?
+**Qn) Which server should I use?**
 
 Ans: Depends. Clara is our biggest/strongest beast with around 80 cores and tons of GPU and memory. However for the same reason almost everyone uses it. So if your job is light weight, run it in other servers. If your job is light weight but needs GPU, run it in jenny.
 
 
-
-Qn) I keep seeing Kate when i type PWD on these servers. What is Kate?
+<br><br>
+**Qn) I keep seeing Kate when i type PWD on these servers. What is Kate?**
 
 Ans: Kate is the name of the file system that is reflected/mounted in all of these servers. So if you create a file in one of the servers, it will be visible in all the others in the same location.
 
 
+<br><br>
 
-Qn) How do I run a terminal in one of the servers, without having to baby sit or can I close my laptop after starting a job, but still want it to run.
+**Qn) How do I run a terminal in one of the servers, without having to baby sit or can I close my laptop after starting a job, but still want it to run.**
 
 Ans: Your one stop shop for all these is [Tmux](https://hackernoon.com/a-gentle-introduction-to-tmux-8d784c404340?gi=e8e4a7d4730c). Tmux is like a virtual terminal that keeps running even after you have detached from it. 
 
@@ -44,23 +45,27 @@ If you don't have time to read the entire documentation, here are some easy comm
 
 login to server.
 command line type : `tmux`
-run your job/do your stuff
-Note down the terminal number at the bottom left corner of the tmux window
+
+run your job/do your stuff. Note down the terminal number at the bottom left corner of the tmux window.
+
 Now do `ctrl+b+d` -disconnects you from that session but the job will keep running
 Note: its Ctrl+b, then leave both the keys, and just press d alone immediately
 
 So later/say you lost your internet connection/want to check what happened to the job, just ssh to same server, do:
+
 `tmux ls` (which will show you list of all currently running tmux terminal sessions)
 then do 
+
 `tmux attach -t 0` (where 0 is the terminal number)
 <br><br>
-Qn) How do I push my code from my laptop/desktop to one of the servers?
+**Qn) How do I push my code from my laptop/desktop to one of the servers?**
 
 Ans: two options
-1) push to github from your laptop. Then go to server pull it down.
+1) push to github (`git push`) from your laptop. Then go to server pull (`git pull`) it down.
 2) [rsync](https://rsync.samba.org/)
 <br><br>
-Qn) No, but I just want to move one big file from server to my laptop. It won't fit in github.
+
+**Qn) No, but I just want to move one big file from server to my laptop. It won't fit in github.**
 
 Ans: [SCP](https://haydenjames.io/linux-securely-copy-files-using-scp/) it to lectura from our server. Then from lectura to your machine/laptop. Here are some examples:
 
