@@ -78,9 +78,10 @@ to scp from jenny to lectura:
 Qn) Now how do I scp from lectura to my laptop ?
 
 From your laptop command line type: 
+
 `scp mithunpaul@lectura.cs.arizona.edu:/home/12JSfunctions.js /Users/mithun/Desktop/junk/`
 
-note:the path in lectura needs to be exact.
+note: the path in lectura needs to be exact.
 
 <br><br>
 Qn) While in a github folder, how do I find out which branch I am in, or I forgot the exact name of the new branch, can I do autocomplete by just pressing tab?
@@ -95,12 +96,12 @@ Ans: Be nice. Look who all are using a given particular server. If lots of peopl
 <br><br>
 Qn) How do I find out how much memory my jobs are using? How do I find out what other jobs/who all are running them in a given server?
 
-Ans: type top/htop
+Ans: type `top/htop`
 
 <br><br>
 Qn)What is the maximum hard disk space I can use in a server?
 
-Ans: Again, be nice. While we have tera bytes of space, we recommend you moving the data you don't use into /data1/home folder of each of the servers. Note that unlike Kate, this folder is not replicated in all the servers.
+Ans: Again, be nice. While we have tera bytes of space, we recommend you moving the data you don't use regularly into /data1/home folder of each of the servers. Note that unlike Kate, this folder is not replicated in all the servers. Also do note that most of the big corpora (like Gigaword, Glove etc) are already available on Kate at:`/data/nlp/corpora`
 <br><br>
 Qn) I keep hearing about ODIN. What is it? Do we follow norse mythology?
 
