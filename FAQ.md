@@ -23,6 +23,7 @@ Ans: They are all firewalled from public internet. Your best bet is to ssh into 
 Ans: two options. 
 - create [aliases](https://www.hostingadvice.com/how-to/set-command-aliases-linuxubuntudebian/) in your .bashrc + [create](https://serverfault.com/questions/277774/how-to-export-my-sshs-public-key) public-private key pair + export to servers.
 - ssh [tunnels](https://drupal.star.bnl.gov/STAR/blog/jeromel/creating-ssh-tunnel-linux)
+
 <br><br>
 **Qn) Which server should I use?**
 
@@ -30,7 +31,7 @@ Ans: Depends. Clara is our biggest/strongest beast with around 80 cores and tons
 
 
 <br><br>
-**Qn) I keep seeing Kate when i type PWD on these servers. What is Kate?**
+**Qn) I keep seeing Kate when I do `pwd` on these servers. What is Kate?**
 
 Ans: Kate is the name of the file system that is reflected/mounted in all of these servers. So if you create a file in one of the servers, it will be visible in all the others in the same location.
 
@@ -43,20 +44,20 @@ Ans: Your one stop shop for all these is [Tmux](https://hackernoon.com/a-gentle-
 
 If you don't have time to read the entire documentation, here are some easy commands.
 
-login to server.
-command line type : `tmux`
+Once you login to server at the command line type : `tmux`
 
 run your job/do your stuff. Note down the terminal number at the bottom left corner of the tmux window.
 
 Now do `ctrl+b+d` -disconnects you from that session but the job will keep running
-Note: its Ctrl+b, then leave both the keys, and just press d alone immediately
+
+Note: its `ctrl+b`, then leave both the keys, and just press `d` **alone** immediately.
 
 So later/say you lost your internet connection/want to check what happened to the job, just ssh to same server, do:
 
 `tmux ls` (which will show you list of all currently running tmux terminal sessions)
 then do 
 
-`tmux attach -t 0` (where 0 is the terminal number)
+`tmux attach -t 0` (where 0 is the terminal number you had noted down before.)
 <br><br>
 **Qn) How do I push my code from my laptop/desktop to one of the servers?**
 
@@ -69,15 +70,14 @@ Ans: two options
 
 Ans: [SCP](https://haydenjames.io/linux-securely-copy-files-using-scp/) it to lectura from our server. Then from lectura to your machine/laptop. Here are some examples:
 
-Sample scp command from jenny to lectura:
-scp afp_eng_199405.xml.gz  mithunpaul@lectura.cs.arizona.edu:/home/mithunpaul/junk/
+to scp from jenny to lectura: `scp afp_eng_199405.xml.gz  mithunpaul@lectura.cs.arizona.edu:/home/mithunpaul/junk/`
 
 <br><br>
-Qn) how to  scp from lectura to laptop 
+Qn) Now how do I scp from lectura to my laptop 
 
-From your laptop type: 
-scp mithunpaul@lectura.cs.arizona.edu:/home/12JSfunctions.js /Users/mithun/Desktop/junk/
-note:the path in lectura needs to be exact
+From your laptop command line type: `scp mithunpaul@lectura.cs.arizona.edu:/home/12JSfunctions.js /Users/mithun/Desktop/junk/`
+
+note:the path in lectura needs to be exact.
 
 <br><br>
 Qn) While in a github folder, how do I find out which branch I am in, or I forgot the exact name of the new branch, can I do autocomplete by just pressing tab?
