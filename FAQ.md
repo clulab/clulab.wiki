@@ -54,8 +54,17 @@ Ans: two options
 2) [rsync](https://rsync.samba.org/)
 
 Qn) No, but I just want to move one big file from server to my laptop. It won't fit in github.
-Ans: SCP it to lectura from server. Then from lectura to your machine. Here are some commands:
+Ans: [SCP](https://haydenjames.io/linux-securely-copy-files-using-scp/) it to lectura from our server. Then from lectura to your machine/laptop. Here are some examples:
 
+Sample scp command from jenny to lectura:
+scp afp_eng_199405.xml.gz  mithunpaul@lectura.cs.arizona.edu:/home/mithunpaul/junk/
+
+
+Qn) how to  scp from lectura to laptop 
+
+From your laptop type: 
+scp mithunpaul@lectura.cs.arizona.edu:/home/12JSfunctions.js /Users/mithun/Desktop/junk/
+note:the path in lectura needs to be exact
 
 Qn) While in a github folder, how do I find out which branch I am in, or I forgot the exact name of the new branch, can I do autocomplete by just pressing tab?
 
@@ -68,6 +77,8 @@ Qn) How do I find out how much memory my jobs are using? How do I find out what 
 Ans: type top/htop
 
 
+Qn)What is the maximum hard disk space I can use in a server?
+Ans: Again, be nice. While we have tera bytes of space, we recommend you moving the data you don't use into /data1/home folder of each of the servers. Note that unlike Kate, this folder is not replicated in all the servers.
 
 QN) I keep hearing about ODIN. What is it? Do we follow norse mythology?
 
@@ -85,3 +96,10 @@ Ans: Well, depends. Most of our heavy weight stuff (including Processors) are in
 
 Qn) What Deep Learning frameworks do you use?
 Ans: DyNet or PyTorch. We have used Keras and/or Tensor flow in the past.
+
+Qn) What IDE do you recommend?
+Ans: PyCharm for Python and IntelliJIDEA for Scala.
+
+Qn) I don't know X command in linux. What do I do?
+Ans: man X
+or as usual google is your answer.
