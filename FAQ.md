@@ -103,3 +103,12 @@ Ans: PyCharm for Python and IntelliJIDEA for Scala.
 Qn) I don't know X command in linux. What do I do?
 Ans: man X
 or as usual google is your answer.
+
+Qn) How do I install packages that I need to run for python. Do I have to install it in the home folder?
+Ans: Welcome Conda/Anaconda[https://www.anaconda.com/]. Its an environment platform which lets you customize what all packages you need to run a given task. 
+
+Qn) But what if I need to run my code, with all the packages in a different operating system.
+Ans: Refer Docker[https://www.docker.com/] or Singularity[https://singularity.lbl.gov/user-guide] 
+
+Qn) But I need more resources than can be delivered by our servers. What option do I have?
+Ans: Our university has a huge cluster called hpc [https://it.arizona.edu/service/high-performance-computing]. Talk to mihai, we usually get some free hours on it. If that also doesn't help, amazon web services is probably your best bet.
