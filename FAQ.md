@@ -1,18 +1,20 @@
-Welcome to the clulab!
+## Welcome to the clulab! Its a great place to be.
 
-Here are some tips/FAQ that might help you catch up with what goes on in the lab.
+These are qns we usually get from a new student joining the lab. Hope this FAQ that might help you catch up with what goes on in the lab. If you still have questions, feel free to ask anyone. Also if you find answer to it, please do add it here so it helps the progeny.
 
 Qn) What are the names of our servers? 
-Ans (as of Nov 2018): {jenny, amy, river, clara}.cs.arizona.edu
+
+Ans: (as of Nov 2018): {jenny, amy, river, clara}.cs.arizona.edu
 
 Qn) Why those names?
+
 Ans: These are all lead female characters in Dr. Who
 
 Qn) How do I login to these servers?
 Ans: They are all firewalled from public internet. Your best bet is to ssh into lectura and then ssh into any of these. Talk to mihai about getting you an account in any of the servers.
 
 Qn) Which server should I use?
-Ans: Depends. Clara is the biggest/strongest beast with around 80 cores and tons of GPU and memory. However for the same reason almost everyone uses it. So if your job is light weight, run it in other servers. If your job is light weight but needs GPU, run it in jenny.
+Ans: Depends. Clara is our biggest/strongest beast with around 80 cores and tons of GPU and memory. However for the same reason almost everyone uses it. So if your job is light weight, run it in other servers. If your job is light weight but needs GPU, run it in jenny.
 
 
 
