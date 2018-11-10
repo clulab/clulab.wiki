@@ -153,7 +153,7 @@ Ans: Refer [Docker](https://www.docker.com/) or [Singularity](https://singularit
 
 **Qn) But I need more resources than can be delivered by our servers. What option do I have?**
 
-Ans: Our university has a huge cluster called hpc [https://it.arizona.edu/service/high-performance-computing]. Talk to mihai, we usually get some free hours on it. If that also doesn't help, amazon web services is probably your best bet.
+Ans: Our university has a huge cluster called (hpc)[https://it.arizona.edu/service/high-performance-computing]. Talk to mihai, we usually get some free hours on it. If that also doesn't help, amazon web services is probably your best bet.
 <br><br>
 
 **Qn) Who is Mihai?**
