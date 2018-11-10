@@ -41,40 +41,16 @@ So later/say you lost your internet connection/want to check what happened to th
 then do 
 `tmux attach -t 0` (where 0 is the terminal number)
 
+Qn) How do I push my code from my laptop/desktop to one of the servers?
+Ans: two options
+1) push to github from your laptop. Then go to server pull it down.
+2) [rsync](https://rsync.samba.org/)
 
-Qn) Github: how do I make tab fill up my github branch name?
-
-Ans:
-Copy this script to: 
-~/.git-completion.bash
-
-and then add this to your .bash_profile (or maybe .bashrc is prob just as good?)
-(it does some color too, but also the git-completion...
-
-#get highlighting in bash shell
-export CLICOLOR=1
-export LSCOLORS=GxFxCxDxBxegedabagaced
-#export TERM=xterm-256color
+Qn) No, but I just want to move one big file from server to my laptop. It won't fit in github.
+Ans: SCP it to lectura from server. Then from lectura to your machine. Here are some commands:
 
 
-#to display branch in prompt
-# first, copy scripts/git-completion.bash to ~/.git-completion.bash
-source ~/.git-completion.bash
-if [ "$USER" = "root" ]; then
-  PS1='\e[1;31m[\u@\h \W$(__git_ps1 " (%s)")]\$\e[0m '
-else
-  PS1='\u@\h \w$(__git_ps1 " (%s)")]\$ '
-fi
+Qn) While in a github folder, how do I find out which branch I am in, or I forgot the exact name of the new branch, can I do autocomplete by just pressing tab?
 
-# enable color support of ls and also add handy aliases
-if [ -x /usr/bin/dircolors ]; then
-    test -r ~/.dircolors && eval "$(dircolors -b ~/.dircolors)" || eval "$(dircolors -b)"
-    alias ls='ls --color'
-    #alias ls='ls --color=auto'
-    #alias dir='dir --color=auto'
-    #alias vdir='vdir --color=auto'
+Ans: Check out [this](https://github.com/git/git/blob/master/contrib/completion/git-completion.bash) great resource and follow the instructions.
 
-    alias grep='grep --color=auto'
-    alias fgrep='fgrep --color=auto'
-    alias egrep='egrep --color=auto'
-fi
