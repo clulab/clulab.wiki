@@ -9,13 +9,13 @@ Ans (as of Nov 2018): {jenny, amy, river, clara}.cs.arizona.edu
 <br><br>
 **Qn) Why those names?**
 
-Ans: These are all lead female characters in Dr. Who . And no, becky's kids are not named after the servers :-D
+Ans: These are all lead female characters in Dr. Who . And no, becky's kids are not named after the servers or vice versa :-D
 
 <br><br>
 **Qn) How do I login to these servers?**
 
 Ans: They are all firewalled from public internet. Your best bet is to ssh into lectura and then ssh into any of these. Talk to mihai about getting you an account in any of the servers.
-
+Eg:., `ssh mithunpaul@lectura.cs.arizona.edu` and `ssh mithunpaul@amy.cs.arizona.edu`
 <br><br>
 
 **Qn) SSH-ing every time is a pain. What do I do?**
@@ -84,6 +84,11 @@ From your laptop command line type:
 note: the path in lectura needs to be exact.
 
 note2: lectura might have a maximum file size limit.
+
+note3: SCP is simply `scp source destination`. So to send from laptop to lectura, you just need to swap things above.
+
+note4: In lectura, you can use a dot to specify you home directory . For example the below one also works because the dot replaced the `/home/mithunpaul` part.
+`scp afp_eng_199405.xml.gz  mithunpaul@lectura.cs.arizona.edu:./junk/`
 
 <br><br>
 **Qn) While in a github folder, how do I find out which branch I am in, or I forgot the exact name of the new branch, can I do autocomplete by just pressing tab?**
