@@ -81,6 +81,17 @@ to scp from jenny to lectura:
 `scp afp_eng_199405.xml.gz  mithunpaul@lectura.cs.arizona.edu:/home/mithunpaul/junk/`
 
 <br><br>
+**Qn) Now how do I scp desktop to one of jenny/amy etc ?**
+
+Ans: In desktop's terminal, first upload file from desktop to lectura:
+
+`scp /lhome/zhengzhongliang/CLU_Projects/2018_CSC585/Lucene_Extract_ARC.tar.gz zhengzhongliang@lectura.cs.arizona.edu:/home/zhengzhongliang/Desktop`
+
+Then scp file from lectura to amy:
+
+`scp Lucene_Extract_ARC.tar.gz zhengzhongliang@amy.cs.arizona.edu:/work/zhengzhongliang/2018_QA`
+
+<br><br>
 **Qn) Now how do I scp from lectura to my laptop ?**
 
 From your laptop command line type: 
