@@ -15,8 +15,14 @@ Ans: These are all lead female characters in Dr. Who . And no, becky's kids are 
 **Qn) How do I login to these servers?**
 
 Ans: They are all firewalled from public internet. Your best bet is to ssh into lectura and then ssh into any of these. Talk to mihai about getting you an account in any of the servers.
+
 Eg:., `ssh mithunpaul@lectura.cs.arizona.edu` and `ssh mithunpaul@amy.cs.arizona.edu`
 <br><br>
+
+**Qn) What is Lectura?**
+
+Ans: It is the one stop server for any communication to and from the CS dept machines. If you are a CS dept student, you are automatically given a lectura account. If not, talk to mihai and/or email : `lab@cs.arizona.edu`
+
 
 **Qn) SSH-ing every time is a pain. What do I do?**
 
@@ -88,6 +94,7 @@ note2: lectura might have a maximum file size limit.
 note3: SCP is simply `scp source destination`. So to send from laptop to lectura, you just need to swap things above.
 
 note4: In lectura, you can use a dot to specify you home directory . For example the below one also works because the dot replaced the `/home/mithunpaul` part.
+
 `scp afp_eng_199405.xml.gz  mithunpaul@lectura.cs.arizona.edu:./junk/`
 
 <br><br>
