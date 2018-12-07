@@ -1,0 +1,1 @@
+Please read this [short tutorial in the processors project](https://github.com/clulab/processors/wiki/Mini-Github-Tutorial).
