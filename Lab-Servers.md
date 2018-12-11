@@ -28,6 +28,11 @@ NOTE: This machine is reserved for public demos. Please talk to Mihai before run
 - CPUs: 16 CPUs (8 physical cores with 2 threads per core)
 - Memory: 132GB of RAM
 
+## File System
+
+Note that all the servers above are independent machines. Each has its own users (although they use the same user and group ids). However, all these machines are also connected to a shared file system. TODO
+
+
 ## Connecting to Servers
 
 First, you need to have permission to connect to the lab servers. Permission is given to CLULab members by contacting the CS department lab administrators via email at lab@cs.arizona.edu.
