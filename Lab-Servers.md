@@ -28,10 +28,25 @@ NOTE: This machine is reserved for public demos. Please talk to Mihai before run
 - CPUs: 16 CPUs (8 physical cores with 2 threads per core)
 - Memory: 132GB of RAM
 
-## File System
+## File Systems on our Servers
 
-Note that all the servers above are independent machines. Each has its own users (although they use the same user and group ids). However, all these machines are also connected to a shared file system. TODO
+### Shared File System
 
+Note that all the servers above are independent machines. Each has its own users (although they use the same user and group names and ids across machines). However, all these machines are also connected to a shared file system that is located on a machine called `kate`. The shared file system is mounted as `/net/kate/storage` on each server. There are two key subdirectories under this file system:
+- `/net/kate/storage/data`, which is designated for the storage of external corpora and other static resources. For example, all the corpora we use for our research is available under `/net/kate/storage/data/nlp/corpora`. For simplicity, this long path is also linked to `/data` on each server. Thus, the corpora directory is also  accessible on every server under `/data/nlp/corpora`.
+- `/net/kate/storage/work`. For simplicity, this path is linked to `/work` on each server. This directory contains the home directories for all the lab users.
+
+Overall, the `/net/kate/storage/data` has a capacity of 20TB, and it uses a RAID system. I don't remember which RAID we ended up using, but it is one that has redundancy included. Thus, we are (somewhat) protected if there is a disk crash. This partition is also backed up, although at the moment (December 2018) the backup script is not running automatically.
+
+Importantly, although this shared file system is reasonably large, it is shared for the whole lab. So, a good etiquette that you should follow is to only store important files that you need to be preserved in your home directory or the corpora directory. Further, it is important to note the obvious fact that this file system is accessed over the network, which, is, of course, also shared between all servers. Thus, please refrain from storing very large files, e.g., hundreds of GB or larger, in your home directory (unless they are critical to some research effort). Accessing large files over the network has the potential of overloading it, which will impact the functionality of all machines. For the storage of large and/or temporary files please see below.
+
+### Local File System
+
+Each server has a scratch partition called `/data1` that is local. Thus, even though all servers contain a `/data1/` directory, this directory is local to each server, and will potentially contain different information across machines. These directories have a capacity between 2 - 3TB. Thus, they are not very large either... But they are useful placeholders for temporary files that tend to be generated during research experiments and have limited lifetime. 
+
+In general, the policy in the lab is to create your personal subdirectory under `/data1/home` called `/data1/home/<YOUR-USER-NAME>`. Organize this directory as you wish.
+
+Please note that the `/data1/` directories do not use a RAID system, and are never backed up. Thus, please do not use to store critical information that you want preserved for a long time.
 
 ## Connecting to Servers
 
