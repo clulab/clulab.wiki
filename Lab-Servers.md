@@ -12,7 +12,7 @@ Because of the above limitations on your home directory, please store all tempor
 
 ### Configure `sbt` to not use the `/tmp` directory
 
-`sbt` tends to write files to the `/tmp` directory and abandon them there. This is especially problematic because `sbt` and other programs refuse to run properly if space is not available at this default location. Luckily, an alternate location can be specified with the `java.io.tmpdir` parameter. Sidestep the problem by calling `sbt` with the extra parameter like so: <code>sbt&nbsp;-Djava.io.tmpdir=/data1/home/you/tmp</code>. The `/tmp` directory on some servers is cleaned periodically, but you would need to do this yourself if you use an alternate location, and of course you can remove your own files from `/tmp` to free up space.
+`sbt` tends to write files to the `/tmp` directory and abandon them there. This is especially problematic because `sbt` and other programs refuse to run properly if space is not available at this default location. Luckily, an alternate location can be specified with the `java.io.tmpdir` parameter. Sidestep the problem like so: <code>sbt&nbsp;-Djava.io.tmpdir=/data1/home/you/tmp</code>. The `/tmp` directory on some servers is cleaned periodically, but you would need to do this yourself if you use an alternate location, and of course you can remove your own files from `/tmp` to free up space.
 
 ### Use the server most appropriate for your task
 
