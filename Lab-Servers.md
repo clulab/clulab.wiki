@@ -1,5 +1,20 @@
 The Computational Language Understanding Lab (CLULab) has four research servers available to its members. They are named Clara, Jenny, Amy, and River. This page contains information about them, how to connect to them, and the key etiquettes for using them.
 
+## Server Usage Policy
+
+### Store only important files in your home directory
+
+Your 
+
+### Use the server most appropriate for your task.
+
+- Clara and Jenny have GPUs, so use these if you have GPU experiments. However, for large GPU experiments, you should try very hard to use HPC.
+- If you have a task that requires vast amounts of memory and CPU then feel free to use Clara. Otherwise, please check if the other servers will suit the task just fine. Just because Clara is the most powerful server should not imply that it should be used for majority of tasks. Be mindful of fellow lab members; they might need a particular server more than you do (e.g., for GPU experiments). 
+
+### Be mindful of other students in the lab.
+
+If you need to run a job on a server that will take most of its computing resources, then please let everyone know. A simple email to clulab@list.arizona.edu asking if you can use the server is appropriate. The reason for this should be obvious.
+
 ## Server Specs
 
 Each server has different system specifications, and knowing them is essential for choosing a server for a task.
@@ -89,15 +104,3 @@ Once you have permission then you can connect through ssh. You will need to crea
     $ ssh clara
 
   The above command should connect you to Clara. You might have to enter your password, but that should be it.
-
-## Etiquette
-
-I think these are the key guidelines:
-
-### Use the server most appropriate for your task.
-
-If you have a task that requires vast amounts of memory and cpu then feel free to use Clara. Otherwise, please check if the other servers will suit the task just fine. Just because Clara is the most powerful server should not imply that it should be used for majority of tasks. Be mindful of fellow lab members; they might need a particular server more than you do. This brings us to the second point.
-
-### Be mindful of other students in the lab.
-
-If you need to run a job on a server that will take most of its computing resources, then please let everyone know. A simple email to clulab@list.arizona.edu asking if you can use the server is appropriate. The reason for this should be obvious.
