@@ -4,14 +4,18 @@ The Computational Language Understanding Lab (CLULab) has four research servers 
 
 ### Store only important files in your home directory
 
-Your 
+Your home directory should be under the `/work/<YOUR USER NAME>` path. If it is not, please contact Mihai immediately. This directory is stored on our file server, is shared between all compute servers, and is accessed by all servers over the network. Our file server has a RAID configuration, so we are protected from (some) disk crashes. Because of this, only store important files that you need to be preserved in your home directory or the `corpora` directory (see below for details).
 
-### Use the server most appropriate for your task.
+### Store temporary files under the `/data1/` partition
+
+Because of the above limitations on your home directory, please store all temporary files created for your experiments under the `/data1/` partition. See the Local File System below for details on how to use it.
+
+### Use the server most appropriate for your task
 
 - Clara and Jenny have GPUs, so use these if you have GPU experiments. However, for large GPU experiments, you should try very hard to use HPC.
 - If you have a task that requires vast amounts of memory and CPU then feel free to use Clara. Otherwise, please check if the other servers will suit the task just fine. Just because Clara is the most powerful server should not imply that it should be used for majority of tasks. Be mindful of fellow lab members; they might need a particular server more than you do (e.g., for GPU experiments). 
 
-### Be mindful of other students in the lab.
+### Be mindful of other students in the lab
 
 If you need to run a job on a server that will take most of its computing resources, then please let everyone know. A simple email to clulab@list.arizona.edu asking if you can use the server is appropriate. The reason for this should be obvious.
 
