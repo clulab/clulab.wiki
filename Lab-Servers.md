@@ -8,7 +8,7 @@ Your home directory should be under the `/work/<YOUR USER NAME>` path. If it is 
 
 ### Store temporary files under the `/data1/` partition
 
-Because of the above limitations on your home directory, please store all temporary files created for your experiments under the `/data1/` partition. See the Local File System below for details on how to use it.
+Because of the above limitations on your home directory, please store all temporary files created during your experiments, e.g., log files or intermediate results,  under the `/data1/` partition. See the Local File System below for details on how to use it.
 
 ### Use the server most appropriate for your task
 
