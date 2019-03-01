@@ -10,6 +10,10 @@ Your home directory should be under the `/work/<YOUR USER NAME>` path. If it is 
 
 Because of the above limitations on your home directory, please store all temporary files created during your experiments, e.g., log files or intermediate results,  under the `/data1/` partition. See the Local File System below for details on how to use it.
 
+### Configure `sbt` to not use the `/tmp` directory
+
+TODO: Keith
+
 ### Use the server most appropriate for your task
 
 - Clara and Jenny have GPUs, so use these if you have GPU experiments. However, for large GPU experiments, you should try very hard to use HPC.
