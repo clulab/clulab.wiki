@@ -38,7 +38,7 @@ Note that all the servers above are independent machines. Each has its own users
 
 Overall, the `/net/kate/storage/data` has a capacity of 20TB, and it uses a RAID system. I don't remember which RAID we ended up using, but it is one that has redundancy included. Thus, we are (somewhat) protected if there is a disk crash. This partition is also backed up, although at the moment (December 2018) the backup script is not running automatically.
 
-Importantly, although this shared file system is reasonably large, it is shared for the whole lab. So, a good etiquette that you should follow is to only store important files that you need to be preserved in your home directory or the corpora directory. Further, it is important to note the obvious fact that this file system is accessed over the network, which, is, of course, also shared between all servers. Thus, please refrain from storing very large files, e.g., hundreds of GB or larger, in your home directory (unless they are critical to some research effort). Accessing large files over the network has the potential of overloading it, which will impact the functionality of all machines. For the storage of large and/or temporary files please see below.
+Importantly, although this shared file system is reasonably large, it is shared for the whole lab. So, a good etiquette that you should follow is to **only store important files that you need to be preserved in your home directory or the corpora directory**. Further, it is important to note the obvious fact that this file system is accessed over the network, which, is, of course, also shared between all servers. Thus, **please refrain from storing very large files, e.g., hundreds of GB or larger, in your home directory **(unless they are critical to some research effort). Accessing large files over the network has the potential of overloading it, which will impact the functionality of all machines. For the storage of large and/or temporary files please see below.
 
 ### Local File System
 
@@ -46,7 +46,7 @@ Each server has a scratch partition called `/data1` that is local. Thus, even th
 
 In general, the policy in the lab is to create your personal subdirectory under `/data1/home` called `/data1/home/<YOUR-USER-NAME>`. Organize this directory as you wish.
 
-Please note that the `/data1/` directories do not use a RAID system, and are never backed up. Thus, please do not use to store critical information that you want preserved for a long time.
+Please note that the `/data1/` directories do not use a RAID system, and are never backed up. Thus, **please do not use to store critical information that you want preserved for a long time**.
 
 ## Connecting to Servers
 
