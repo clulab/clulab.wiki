@@ -12,7 +12,7 @@ Because of the above limitations on your home directory, please store all tempor
 
 ### Configure `sbt` to not use the `/tmp` directory
 
-TODO: Keith
+`sbt` tends to write files to the `/tmp` directory and abandon them there. This is especially problematic because `sbt` also refuses to run properly if space is not available at this default location. Luckily, an alternate location can be specified with the `java.io.tmpdir` parameter. You can sidestep the problem by calling `sbt` with the extra parameter like so: `sbt -Djava.io.tmpdir=/data1/home/you/tmp`. The `/tmp` directory on some servers is cleaned periodically, but you would need to do this yourself if you use an alternate location.
 
 ### Use the server most appropriate for your task
 
