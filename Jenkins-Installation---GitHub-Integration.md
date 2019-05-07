@@ -1,3 +1,7 @@
+# Install Jenkins
+
+## Create and run the Docker container
+
 1- Download the jenkins image, create a Docker container and run it in the background:
 
 `docker run --name jenkins -d -p 8090:8080  jenkins/jenkins:lts `
@@ -29,6 +33,16 @@ cat /var/jenkins_home/secrets/initialAdminPassword
 exit
 ```
 
+## Post-Installation setup
+
+1- Browse to _http://jenkins.cs.arizona.edu:8090_. The **Unlock Jenkins** page will open and ask for the _initialAdminPassword_. Paste it and click Continue:
+![](https://jenkins.io/doc/book/resources/tutorials/setup-jenkins-01-unlock-jenkins-page.jpg)
+
+2- Install the suggested plugins
+
+3- Create the admin user.
+
+# Integrate with GitHub
 
 A. Plugin configuration
 
