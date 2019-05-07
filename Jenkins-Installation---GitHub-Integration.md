@@ -1,24 +1,34 @@
 1- Download the jenkins image, create a Docker container and run it in the background:
+
 `docker run --name jenkins -d -p 8090:8080  jenkins/jenkins:lts `
 * --name: give a custom name to the container
 * -d: run the container in the background ("detached")
 * -p 8090:8080: maps the 8090 port on the host to the 8080 port on the container
 
 2- Access the container's shell to install additional software (e.g. _sbt_) and retrieve the initialAdminPassword that will be needed to configure Jenkins:
+
 `docker exec -u 0 -it jenkins bash`
 * -u 0: access as root
 * -it jenkins: use the container created in the previous step
 
 3- The image _jenkins/jenkins:lts_ is built on Ubuntu. Additional software can be installed through _apt-get_. For example, to install _sbt_:
+
 `apg-get update
+
 apt-get install apt-transport-https
+
 echo "deb https://dl.bintray.com/sbt/debian /" | tee -a /etc/apt/sources.list.d/sbt.list
+
 apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv 2EE0EA64E40A89B84B2DF73499E82A75642AC823
+
 apt-get update
+
 apt-get install sbt`
 
 4- Before exiting the container's shell, print and copy the _initialAdminPassword_:
+
 `cat /var/jenkins_home/secrets/initialAdminPassword `
+
 `exit`
 
 
