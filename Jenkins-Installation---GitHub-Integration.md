@@ -44,7 +44,7 @@ exit
 
 # Integrate with GitHub
 
-A. Plugin configuration
+## Plugin configuration
 
 Manage Jenkins > Configure System > GitHub section -> Advanced -> Manage Additional GitHub Actions > Convert Login and Password to token.
 
@@ -65,11 +65,12 @@ Manage Jenkins > Configure System > GitHub section -> Advanced -> Override Hook 
 Check "Specify another hook URL for GitHub configuration" and write http://jenkins.cs.arizona.edu:8090/github-webhook/
 Save
 
-B. Create global credential
+## Create global credential
 
 
 
-B. Job Configuration
+## Job Configuration
+
 New Item
 Enter a name for the job, select Mutibranch Pipeline and click ok
 
