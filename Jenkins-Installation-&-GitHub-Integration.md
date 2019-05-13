@@ -50,6 +50,7 @@ exit
 2- In **GitHub** section click **Advanced** and select _Convert Login and Password to token_ in **Manage Additional GitHub Actions**.
 
 Select _From login and password_:
+* **GitHub API URL** = https://api.github.com
 * **Login** = _valid github user_
 * **Password** = _valid github password_
 
