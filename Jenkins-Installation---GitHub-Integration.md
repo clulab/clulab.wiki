@@ -74,15 +74,17 @@ Save
 1- Click **New Item** on Jenkins home page. Enter a name for the job, select **Mutibranch Pipeline** and click **OK**.
 
 2- In **Branch Sources** click **Add source** and select **Github**.
-
+```
 **Credentials** = _global credential_
 **Owner** = clulab
 **Repository** = _repository_
+```
 
 In **Build Configuration**:
-
+```
 **Mode** =  by Jenkinsfile
 **script path** = jenkinsfile
+```
 
 Click **Save** 
 
