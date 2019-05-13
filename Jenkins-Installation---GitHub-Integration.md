@@ -35,8 +35,7 @@ exit
 
 ## Post-Installation setup
 
-1- Browse to _http://jenkins.cs.arizona.edu:8090_. The **Unlock Jenkins** page will open and ask for the _initialAdminPassword_. Paste it and click Continue:
-![](https://jenkins.io/doc/book/resources/tutorials/setup-jenkins-01-unlock-jenkins-page.jpg)
+1- Browse to _http://jenkins.cs.arizona.edu:8090_. The **Unlock Jenkins** page will open and ask for the _initialAdminPassword_. Paste it and click **Continue**.
 
 2- Install the suggested plugins
 
@@ -80,7 +79,7 @@ Save
 
 In **Build Configuration**:
 * **Mode** =  by Jenkinsfile
-* **script path** = jenkinsfile
+* **Script Path** = jenkinsfile
 
 Click **Save** 
 
