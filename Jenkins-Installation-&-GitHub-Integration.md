@@ -74,7 +74,7 @@ Save
 
 * **Kind** = Username with password
 * **Username** = _valid gihthub user name_
-* **Password** = _valid gihthub password_
+* **Password** = _valid gihthub password or personal API Token_
 
 4- Click **OK**.
 
