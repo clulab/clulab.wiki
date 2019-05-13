@@ -66,6 +66,17 @@ Save
 
 ## Create global credential
 
+1- Click **Credentials** in the left menu on Jenkins home page.
+
+2- Click on the Global credentials domain.
+
+3- Click **Add Credential** in the left menu.
+
+* **Kind** = Username with password
+* **Username** = _valid gihthub user name_
+* **Password** = _valid gihthub password_
+
+4- Click **OK**.
 
 
 ## Job Configuration
