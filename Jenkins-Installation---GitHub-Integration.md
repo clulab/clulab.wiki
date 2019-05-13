@@ -71,20 +71,23 @@ Save
 
 ## Job Configuration
 
-New Item
-Enter a name for the job, select Mutibranch Pipeline and click ok
+1- Click **New Item** on Jenkins home page. Enter a name for the job, select **Mutibranch Pipeline** and click **OK**.
 
-Branch Sources -> Add source -> Github
-In Credentials select the global credential
-Owner = clulab
-Repository = eidos
+2- In **Branch Sources** click **Add source** and select **Github**.
 
-Build Configuration
-Mode =  by Jenkinsfile
-script path = jenkinsfile
+**Credentials** = _global credential_
+**Owner** = clulab
+**Repository** = _repository_
 
-Save. (jenkins will scan the respository in search of jenkinfiles)
+In **Build Configuration**:
 
-Check if the webhook has been created in github Settings -> Webhooks
+**Mode** =  by Jenkinsfile
+**script path** = jenkinsfile
+
+Click **Save** 
+
+Jenkins will scan the _respository_ in search of jenkinfiles and start a first test if finds any.
+
+3- Check if the webhook has been created in github: Settings -> Webhooks
 
 
