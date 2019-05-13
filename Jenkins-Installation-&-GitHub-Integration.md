@@ -45,24 +45,27 @@ exit
 
 ## Plugin configuration
 
-Manage Jenkins > Configure System > GitHub section -> Advanced -> Manage Additional GitHub Actions > Convert Login and Password to token.
+1- Click **Manage Jenkins** in the left menu on Jenkins home page. Click **Configure System**.
 
-Select From login and password:
-Login = github user
-Password = github password
-Create token credentials
+2- In **GitHub** section click **Advanced** and select _Convert Login and Password to token_ in **Manage Additional GitHub Actions**.
 
-Manage Jenkins > Configure System > GitHub section
+Select _From login and password_:
+* **Login** = _valid github user_
+* **Password** = _valid github password_
 
-Add Github Server -> Github Server
-In Credentials select the generated token credential
-Test connection
-Enable Manage hooks for automatic mode
+Click **Create token credentials**.
 
+3- In **GitHub section** select _Github Server_ in **Github Server**.
+* **API URL** = https://api.github.com
+* **Credential** = select the generated token credential
 
-Manage Jenkins > Configure System > GitHub section -> Advanced -> Override Hook URL
-Check "Specify another hook URL for GitHub configuration" and write http://jenkins.cs.arizona.edu:8090/github-webhook/
-Save
+Click *Test connection*. It should return a message that saying the credential has been verified.
+
+Switch on **Manage hooks** for automatic mode.
+
+Click **Advanced** again and in _Override Hook URL_ section switch on _Specify another hook URL for GitHub configuration_ and write http://jenkins.cs.arizona.edu:8090/github-webhook/ in the text-box.
+
+Click **Save**.
 
 ## Create global credential
 
