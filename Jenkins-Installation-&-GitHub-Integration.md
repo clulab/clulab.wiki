@@ -2,7 +2,7 @@
 
 ## Create and run the Docker container
 
-1- Download the jenkins image, create a Docker container and run it in the background:
+1- Download the Jenkins image, create a Docker container and run it in the background:
 
 `docker run --name jenkins -d -p 8090:8080  jenkins/jenkins:lts `
 * `--name`: give a custom name to the container
@@ -108,7 +108,25 @@ Jenkins will scan the _respository_ in search of jenkinfiles and start a first t
 
 2- Click **Delete Repository** in the left menu and accept.
 
-3- Browse to the github repository -> Settings -> Webhooks. Delete the jenkins weebhook.
+3- Browse to the github repository -> Settings -> Webhooks. Delete the Jenkins weebhook.
 
 4- To use Travis instead of Jenkins, follow the instructions in https://docs.travis-ci.com/user/tutorial/
 
+## Jenkinsfiles
+
+For a branch to be tested by Jenkins, a file with the name **jenkinsfile **must be added to the root directory. The content of that file should look like the following example:
+```
+pipeline {
+  agent any
+    stages {
+
+        stage('Test') {
+	            steps {
+			  echo "Testing..."
+			  sh "sbt ++2.12.4 test"
+		}
+        }
+      }
+}
+```
+The file above can be used to test the branch using **sbt**.
