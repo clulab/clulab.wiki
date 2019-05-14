@@ -119,14 +119,13 @@ For a branch to be tested by Jenkins, a file with the name **jenkinsfile **must 
 pipeline {
   agent any
     stages {
-
         stage('Test') {
-	            steps {
-			  echo "Testing..."
-			  sh "sbt ++2.12.4 test"
-		}
+	      steps {
+		  echo "Testing..."
+		  sh "sbt ++2.12.4 test"
+	      }
         }
-      }
+    }
 }
 ```
 The file above can be used to test the branch using **sbt**.
