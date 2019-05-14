@@ -94,7 +94,7 @@ Click **Save**.
 
 In **Build Configuration**:
 * **Mode** =  by Jenkinsfile
-* **Script Path** = jenkinsfile
+* **Script Path** = jenkinsfile (This value assumes that the jenkinsfile is named "jenkinsfile" and is located at the root of the repository)
 
 Click **Save** 
 
@@ -114,7 +114,7 @@ Jenkins will scan the _respository_ in search of jenkinfiles and start a first t
 
 ## Jenkinsfiles
 
-For a branch to be tested by Jenkins, a file with the name **jenkinsfile **must be added to the root directory. The content of that file should look like the following example:
+For a branch to be tested by Jenkins, a file with the name "jenkinsfile" must be added to the root directory. The content of that file should look like the following example:
 ```
 pipeline {
   agent any
