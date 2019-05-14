@@ -102,4 +102,13 @@ Jenkins will scan the _respository_ in search of jenkinfiles and start a first t
 
 3- Check if the webhook has been created in github: Settings -> Webhooks
 
+## Delete Job
+
+1- On Jenkins home page, click in the job's name
+
+2- Click **Delete Repository** in the left menu and accept.
+
+3- Browse to the github repository -> Settings -> Webhooks. Delete the jenkins weebhook.
+
+4- To use Travis instead of Jenkins, follow the instructions in https://docs.travis-ci.com/user/tutorial/
 
