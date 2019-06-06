@@ -1,5 +1,7 @@
 # Install Jenkins
 
+Note that Jenkins has already been installed on `river`. If you just want to configure one of our GitHub projects to use our installation of Jenkins, jump directly to the "Job Configuration" step. There should be a global credential available that you could use. If it gives you any problem go back to  "Create global credential" to create a new one.
+
 ## Create and run the Docker container
 
 1- Download the Jenkins image, create a Docker container and run it in the background:
