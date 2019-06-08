@@ -102,7 +102,7 @@ Click **Save**
 
 Jenkins will scan the _respository_ in search of jenkinfiles and start a first test if finds any.
 
-3- Check if the webhook has been created in github: Settings -> Webhooks
+3- Check if the webhook has been created in the corresponding GitHub repository. Go to the project's GitHub page and check: Settings -> Webhooks. You should see a new hook that points to `jenkins.cs.arizona.edu`.
 
 ## Delete Job
 
