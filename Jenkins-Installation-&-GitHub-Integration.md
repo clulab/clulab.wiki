@@ -131,3 +131,26 @@ pipeline {
 }
 ```
 The file above can be used to test the branch using **sbt**.
+
+## AnsiColors
+
+Support for ANSI escape sequences, including colors, in the console output can be added through the **AnsiColor Plugin**:
+
+1- Install the plugin in **Manage Jenkins** -> **Manage Plugins**
+
+2- Add a wrapper in the jenkinsfile:
+```
+pipeline {
+  agent any
+    stages {
+        stage('Test') {
+	      steps {
+                  ansiColor('xterm') {
+		      echo "Testing..."
+		      sh "sbt ++2.12.4 test"
+                  }
+	      }
+        }
+    }
+}
+```
