@@ -10,26 +10,25 @@ TODO
 
 1. Idioms: use “off-the-shelf” instead of “off-the-shelves”.
 
-2. Use “approach” or “method” instead of “system”. The former refers to research ideas; the latter indicates a whole software system, which is usually not the case in these papers.
+2. "System" vs. "method": In a research paper use “approach” or “method” instead of “system”. The former refers to research/scientific ideas; the latter indicates a whole software system, which is usually not the focus in these papers. Using "system" is not only incorrect in most cases, it also may affect you negatively because the reviewer may perceive your work as software development instead of a research contribution. 
 
-3. A “model” is what a method produces/learn, i.e., its output. In most of your text, you should use “method/approach” instead of “model”. 
+3. A “model” is what a method or classifier produces/learn, i.e., its output. For example, if your method relies on deep learning, the model is the set of network weights learned during training. In most of your text, you should use “method/approach” instead of “model” when you discuss your approach. 
 
 ## Common punctuations and abbreviations
 
-Use Oxford commas. That is, use “A, B, and C” instead of “A, B and C”.
+1. Use Oxford commas to reduce the ambiguity in your text. That is, use “A, B, and C” instead of “A, B and C”. See why here: https://en.wikipedia.org/wiki/Serial_comma#Resolving_ambiguity 
 
-Use American instead of British spelling. For example, use “analyze” instead of “analyse”
+2. Use American instead of British spelling. For example, use “analyze” instead of “analyse”.
 
-“eg.” is spelled “e.g.” and is followed by comma.
+3. “eg.” is spelled “e.g.” and is always followed by comma. "e.g." means "exempli gratia" or "for example" in English. Just like you add comma after "for example", you should add a comma after "e.g.".
 
-There is always a comma before "etc.".
+4. There is always a comma before "etc.". For example: "mammals include dogs, cats, etc."
 
-"i.e." is spelled in lower case, and requires commas before and after.
+5. "i.e." is spelled in lower case inside a sentence, and requires commas before and after. "i.e." means "id est" or "that is" or "in other words" in English.
 
-Always use commas before "which". 
+6. Always use commas before "which". 
 
-correct spelling for "et al."
-
+7. The correct spelling for "et al." is what you see here. "Et al." means "et alii" (or "and others" in English). Thus, "alii" is the abbreviated word here.
 
 ## common spelling mistakes
 
