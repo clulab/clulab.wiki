@@ -20,18 +20,20 @@ TODO
 
 2. Use American instead of British spelling. For example, use “analyze” instead of “analyse”.
 
-3. “eg.” is spelled “e.g.” and is always followed by comma. "e.g." means "exempli gratia" or "for example" in English. Just like you add comma after "for example", you should add a comma after "e.g.".
+3. “Eg.” is correctly spelled “e.g.” and is always followed by comma. "E.g." means "exempli gratia" or "for example" in English. Just like you add comma after "for example", you should add a comma after "e.g.".
 
 4. There is always a comma before "etc.". For example: "mammals include dogs, cats, etc."
 
-5. "i.e." is spelled in lower case inside a sentence, and requires commas before and after. "i.e." means "id est" or "that is" or "in other words" in English.
+5. "I.e." is spelled in lower case inside a sentence, and requires commas before and after. "I.e." means "id est" or "that is" or "in other words" in English.
 
 6. Always use commas before "which". 
 
 7. The correct spelling for "et al." is what you see here. "Et al." means "et alii" (or "and others" in English). Thus, "alii" is the abbreviated word here.
 
-## common spelling mistakes
+## Common spelling mistakes
 
-"parenthesis" is singular. "parentheses" is plural
+1. "parenthesis" is singular. "parentheses" is plural. Similarly, "hypothesis" is singular, while "hypotheses" is plural.
+
+
 
 
