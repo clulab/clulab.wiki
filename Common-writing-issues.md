@@ -4,7 +4,21 @@ Needless to say, writing a research article is a big part of your graduate work.
 
 ## Paper structure
 
-TODO
+The most common structure for an empirical NLP paper in CS (but by no means the only one!) is this:
+1. Introduction: summary of what your paper is about (see below for details)
+2. Related work: how your work builds on and compares against previous work. Summarize what is relevant, and, for each class of papers discussed, explain how your work is different and, ideally, better.
+3. Approach: description of your approach. This is the place to be technical.
+4. Experimental setup: describe how you evaluated your method. Include a description of the dataset(s) used, baselines, and any practical details that are important (e.g., how you tuned the parameters in your model). 
+6. Discussion of results: list the results you measured, and discuss what they mean.
+7. Conclusion: take home message.
+
+Very often, the hardest section to write is the Introduction. Because of this, I recommend following this strict structure (at least until you are comfortable with your writing skills):
+1. First paragraph: what problem are you working on. Why is it important, and why is it hard.
+2. Second paragraph: a summary of your contribution in plain English. This paragraph should be understandable to a scientist that may not be exactly in your field. Thus, minimize NLP/ML jargon as much as possible. 
+3. Third paragraph (optional): a more technical summary of the above paragraph. This is to get the NLP readers excited about your work.
+4. Contributions: an itemized list of the contributions of this paper. Make this as specific as you can, so it is crystal clear to anybody who reads it what the contribution of this work is. Aim for around three items here.
+
+
 
 ## Common phrases
 
