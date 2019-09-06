@@ -45,7 +45,7 @@ As an example, a paper that follows this structure is here: https://www.aclweb.o
 
 5. "I.e." is spelled in lower case inside a sentence, and requires commas before and after. "I.e." means "id est" or "that is" or "in other words" in English.
 
-6. Always use commas before "which". 
+6. Always use commas before "which". In fact, it's good to review the difference in usage and *meaning* of "that" vs. "which": https://www.writersdigest.com/online-editor/which-vs-that
 
 7. The correct spelling for "et al." is what you see here. "Et al." means "et alii" (or "and others" in English). Thus, "alii" is the abbreviated word here.
 
