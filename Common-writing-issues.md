@@ -53,6 +53,8 @@ As an example, a paper that follows this structure is here: https://www.aclweb.o
 
 1. "parenthesis" is singular. "parentheses" is plural. Similarly, "hypothesis" is singular, while "hypotheses" is plural.
 
+2. "data" is plural, "datum" is singular (for a generic item in the set of data).
+
 
 
 
