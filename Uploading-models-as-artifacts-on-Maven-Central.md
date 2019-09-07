@@ -13,5 +13,5 @@ We're working on uploading the timenorm and geonorm models as separate artifacts
 1. Copy the directory structure from `/data/nlp/code/models-skeleton.tgz` on our servers.
 2. Edit `build.sbt` to match your project's name. Change the name of the class in `src/main/scala/org/clulab/ProcessorsModelsDummyClass.scala` to something unique to your project.
 3. Put the model file(s) into `src/main/resources/whatever/you/want`.
-4. Run 'sbt release'.
+4. Run `sbt release`.
 
