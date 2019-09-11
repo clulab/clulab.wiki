@@ -84,28 +84,28 @@ Once you have permission then you can connect through ssh. You will need to crea
 2 Edit the config file as follows (note that you need to replace yournetid with your own UANetID):
 
     Host lectura
-    2   User yournetid
-    3   Hostname lectura.cs.arizona.edu
-    4 
-    5 Host jenny
-    6   User yournetid
-    7   ForwardX11Trusted yes
-    8   ProxyCommand ssh -q -W %h:%p lectura
-    9 
-    10 Host amy
-    11   User yournetid
-    12   ForwardX11Trusted yes
-    13   ProxyCommand ssh -q -W %h:%p lectura
-    14 
-    15 Host river
-    16   User yournetid
-    17   ForwardX11Trusted yes
-    18   ProxyCommand ssh -q -W %h:%p lectura
-    19 
-    20 Host clara
-    21   User yournetid
-    22   ForwardX11Trusted yes
-    23   ProxyCommand ssh -q -W %h:%p lectura                                       
+      User yournetid
+      Hostname lectura.cs.arizona.edu
+     
+    Host jenny
+      User yournetid
+      ForwardX11Trusted yes
+      ProxyCommand ssh -q -W %h:%p lectura
+    
+    Host amy
+      User yournetid
+      ForwardX11Trusted yes
+      ProxyCommand ssh -q -W %h:%p lectura
+    
+    Host river
+      User yournetid
+      ForwardX11Trusted yes
+      ProxyCommand ssh -q -W %h:%p lectura
+    
+    Host clara
+      User yournetid
+      ForwardX11Trusted yes
+      ProxyCommand ssh -q -W %h:%p lectura                                       
 
 3 Connect to a server!
 
