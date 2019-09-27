@@ -51,6 +51,8 @@ As an example, a paper that follows this structure is here: https://www.aclweb.o
 
 8. From Jimmy Lin: put footnotes immediately after sentence punctuation not before. For example, this is good placement: "I'm never sick at sea.\footnote{Well, hardly ever.}"
 
+9. There is no comma after "such as". For example, "animals such as dogs and cats". 
+
 ## Common spelling mistakes
 
 1. "parenthesis" is singular. "parentheses" is plural. Similarly, "hypothesis" is singular, while "hypotheses" is plural.
