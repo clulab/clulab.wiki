@@ -2,7 +2,7 @@
 
 Needless to say, writing a research article is a big part of your graduate work. This document aims to provide guidance on the common issues your advisors have seen in this process. This is by no means a complete document; it will grow as we see issues popping up. So please come back often.
 
-## Paper structure
+## 1. Paper structure
 
 ### Overall structure
 
@@ -24,7 +24,7 @@ Very often, the hardest section to write is the Introduction. Because of this, I
 
 As an example, a paper that follows this structure is here: https://www.aclweb.org/anthology/K17-1009 
 
-## Common phrases
+## 2. Common phrases
 
 1. "System" vs. "method": In a research paper use “approach” or “method” instead of “system”. The former refers to research/scientific ideas; the latter indicates a whole software system, which is usually not the focus in these papers. Using "system" is not only incorrect in most cases, it also may affect you negatively because the reviewer may perceive your work as software development instead of a research contribution. 
 
@@ -33,7 +33,7 @@ As an example, a paper that follows this structure is here: https://www.aclweb.o
 3. Idioms: use “off-the-shelf” instead of “off-the-shelves”.
 
 
-## Common punctuations and abbreviations
+## 3. Common punctuations and abbreviations
 
 1. Use Oxford commas to reduce the ambiguity in your text. That is, use “A, B, and C” instead of “A, B and C”. See why here: https://en.wikipedia.org/wiki/Serial_comma#Resolving_ambiguity 
 
@@ -53,13 +53,13 @@ As an example, a paper that follows this structure is here: https://www.aclweb.o
 
 9. There is no comma after "such as". For example, "animals such as dogs and cats". 
 
-## Common spelling mistakes
+## 4. Common spelling mistakes
 
 1. "parenthesis" is singular. "parentheses" is plural. Similarly, "hypothesis" is singular, while "hypotheses" is plural.
 
 2. "data" is plural, "datum" is singular (to refer to a generic item in the set of data).
 
-### Other errors
+### 5. Other errors
 
 1. Do not capitalize words unnecessarily. For example, in the sentence "Social Media has been recognized as...", "Social Media" should *not* be capitalized. Aim to capitalize just names, and acronyms. 
 
