@@ -57,6 +57,6 @@ As an example, a paper that follows this structure is here: https://www.aclweb.o
 
 2. "data" is plural, "datum" is singular (to refer to a generic item in the set of data).
 
+### Other errors
 
-
-
+1. Do not capitalize words unnecessarily. For example, in the sentence "Social Media has been recognized as...", "Social Media" should *not* be capitalized. Aim to capitalize just names, and acronyms. 
