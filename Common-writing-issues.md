@@ -64,3 +64,7 @@ As an example, a paper that follows this structure is here: https://www.aclweb.o
 1. Do not capitalize words unnecessarily. For example, in the sentence "Social Media has been recognized as...", "Social Media" should *not* be capitalized. Aim to capitalize just names, and acronyms. 
 
 2. Minimize coreference to increase clarity. For example, *It* in the second sentence in this text "For example, XYZ propose a supervised learning approach that ... It tackles several problems..." is fairly ambiguous. When ambiguities exist, please replace the pronouns with a more descriptive noun phrase, e.g., the second sentence in the above example reads better as "The proposed approach tackles several problems..."
+
+### 6. Advice from other people
+
+[Novelist Cormac McCarthy’s tips on how to write a great science paper](https://www.nature.com/articles/d41586-019-02918-5)
