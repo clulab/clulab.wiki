@@ -53,6 +53,8 @@ As an example, a paper that follows this structure is here: https://www.aclweb.o
 
 9. There is no comma after "such as". For example, "animals such as dogs and cats". 
 
+10. From Mike Hammond: I find that students are often seduced by using acronyms, easier to type, looks "sciency", etc. For my money, I think that unless they're using an acronym that everybody in the general field uses, this should be really avoided.
+
 ## 4. Common spelling mistakes
 
 1. "parenthesis" is singular. "parentheses" is plural. Similarly, "hypothesis" is singular, while "hypotheses" is plural.
