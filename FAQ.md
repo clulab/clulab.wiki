@@ -181,7 +181,8 @@ Ans: Refer [Docker](https://www.docker.com/) or [Singularity](https://singularit
 Ans: Our university has a huge cluster called [hpc](https://it.arizona.edu/service/high-performance-computing). Talk to mihai, we usually get some free hours on it. If that also doesn't help, amazon web services is probably your best bet.
 <br><br>
 
-**Qn) How do I know which meetings I should attend?
+**Qn) How do I know which meetings I should attend?**
+
 Ans: Most of the meetings of our lab are shown in the [clulab calendar](https://calendar.google.com/calendar/b/1/embed?src=nr0hgcuq44rq3gc3cuj2em3ajo@group.calendar.google.com&ctz=America/Phoenix). Note that you need to be logged in using catmail login if you even have to see the meetings in this calendar. However, to get permissions to add a meeting you need to email mihai.
 
 **Qn) Who is Mihai?**
