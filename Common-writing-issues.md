@@ -34,7 +34,7 @@ As an example, a paper that follows this structure is here: https://www.aclweb.o
 
 4. Never use "many". Use the exact number or "several". For example, you should say "We analyze and examine the effect of such techniques on several datasets" or "3 datasets" instead of "many datasets".
 
-5. 
+5. Avoid 'selfish' adjectives. Eg: "interesting". An "interesting example" might be interesting to you only, not to others.
 
 
 ## 3. Common punctuations and abbreviations
