@@ -17,6 +17,7 @@ An unordered (?) list of projects that can be worked on, ideally with a "point o
     - input: ontology and extractions
     - output: stats
 
+- **Entity boundaries** (Becky): Train something like BERT to know which conjunctions to split entities on and which not to... shouldn't need much data, right? It's just a binary classification...
 
 ## Software-Oriented
 
