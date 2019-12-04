@@ -25,3 +25,6 @@ An unordered (?) list of projects that can be worked on, ideally with a "point o
 
 - **Compare Dynet and PyTorch on the JVM** (Mihai/Keith): this may lead to rewriting some of processors code to use Nexus (the PyTorch) Scala wrapper rather than our own fatdynet.
 
+- **Solve the Large Dependency Problem** (Keith): We need something to store large dependencies such as neural network
+models, word to vector files, geolocation databases, etc. that interfaces well with the build system and versions well.
+This may mean running our own maven-type server.
