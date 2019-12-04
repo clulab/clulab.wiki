@@ -4,11 +4,11 @@ An unordered (?) list of projects that can be worked on, ideally with a "point o
 
 ## Research-Oriented
 
-- **cross-sentence causal relation extraction** (Becky/Fan): Many causal relations expressed in text are *not* contained within a single sentence.  Further, the causal connection is not often explicity marked (i.e., ... As a result, ...).  This project is aimed at finding cross-sentence causal relations, where the cause and effect are in different sentences.  Ideally, the project will make use of the capabilities of Eidos, and potentially previous work on causal embeddings.
+- **Cross-sentence causal relation extraction** (Becky/Fan): Many causal relations expressed in text are *not* contained within a single sentence.  Further, the causal connection is not often explicitly marked (i.e., ... As a result, ...).  This project is aimed at finding cross-sentence causal relations, where the cause and effect are in different sentences.  Ideally, the project will make use of the capabilities of Eidos, and potentially previous work on causal embeddings.
     - odin cross-sentence mentions with embedding constraints
     - train the embeddings on extracted pairs from Eidos
 
-- **causal relations in personal stories** (Becky): Extracting causal relations in household stories of experiences with food insecurity, interventions, etc.  These can then be aligned with the graphs of causal relations (CAGs) extracted from larger document collections (e.g., UN reports, etc.).  There is an interesting story here -- the overlap (or lack thereof) between what impacts people at a personal level and what the international aid organizations are doing/reporting.  
+- **Causal relations in personal stories** (Becky): Extracting causal relations in household stories of experiences with food insecurity, interventions, etc.  These can then be aligned with the graphs of causal relations (CAGs) extracted from larger document collections (e.g., UN reports, etc.).  There is an interesting story here -- the overlap (or lack thereof) between what impacts people at a personal level and what the international aid organizations are doing/reporting.  
     - Use case with data from Ethiopia
     - Mihai mentioned that there is a lot of implicit causality here, interesting by itself...
 
@@ -19,7 +19,9 @@ An unordered (?) list of projects that can be worked on, ideally with a "point o
 
 - **Entity boundaries** (Becky): Train something like BERT to know which conjunctions to split entities on and which not to... shouldn't need much data, right? It's just a binary classification...
 
+- **Contextualized embeddings at different levels of abstraction** (Mihai): a generalization of FLAIR.
+
 ## Software-Oriented
 
-- **something about Fat Dynet?** (Mihai/Keith)
+- **Compare Dynet and PyTorch on the JVM** (Mihai/Keith): this may lead to rewriting some of processors code to use Nexus (the PyTorch) Scala wrapper rather than our own fatdynet.
 
