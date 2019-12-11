@@ -21,6 +21,8 @@ An unordered (?) list of projects that can be worked on, ideally with a "point o
 
 - **Contextualized embeddings at different levels of abstraction** (Mihai): a generalization of FLAIR.
 
+- **Analyze societal biases encoded in contextualized embedding** (Mihai).
+
 ## Software-Oriented
 
 - **Compare Dynet and PyTorch on the JVM** (Mihai/Keith): this may lead to rewriting some of processors code to use Nexus (the PyTorch) Scala wrapper rather than our own fatdynet.
