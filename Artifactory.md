@@ -5,8 +5,8 @@ to build many of the lab's software projects, the lab is now running an instance
 `river`.  This is where some of the larger models and other resources have been placed.  This document
 describes how
 
-* the public can read from the repo and thereby reuse the models and other resources deposited there
-* certain authorized users can write to the repo and therefore publish to the wider world
+* the public can read from the repo and thereby reuse the models and other resources deposited there,
+* certain authorized users can write to the repo and therefore publish to the wider world, and
 * administers can install, configure, and integrate the system in case it should ever need to be reinstalled
  or just modified.
 
