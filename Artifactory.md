@@ -13,7 +13,50 @@ describes how
 ## For Model Readers
 
 The URL for this repository is `http://artifactory.cs.arizona.edu`.  This location is little known to the wider
-world, in particular, `sbt`, so in the `build.sbt` file of our typical project, a 
+world, in particular, `sbt`, so in the `build.sbt` file of our typical project, a `resolver` needs to be added so
+that the lab's servers are searched:
+
+```scala
+resolvers += "Artifactory" at "http://artifactory.cs.arizona.edu:8081/artifactory/sbt-release"
+```
+or
+```scala
+resolvers ++= Seq(
+  // Other resolvers...
+  "Artifactory" at "http://artifactory.cs.arizona.edu:8081/artifactory/sbt-release",
+  // Other resolvers...
+)
+```
+
+Next, make sure that `sbt` is looking for the right dependency.  That is determined by how the dependency
+was named and versioned when it was uploaded to Artifactory.  Often the `README.md` file of the project
+will explain how to specify the current version.  You will probably need to add lines similar to these:
+
+```scala
+libraryDependencies += "org.clulab" % "glove-42b-300d" % "0.1.0"
+```
+or
+```scala
+libraryDependencies ++= Seq(
+  // Other library dependencies
+  "org.clulab" % "glove-42b-300d" % "0.1.0",
+  // Other library dependencies
+)
+```
+
+Lastly, your program needs to be able to do something with the resource that should be contained
+within the library dependency.  Resources are often placed in the `org.clulab` namespace, but
+further details depend on the particular project.  Your code might look like some of these:
+
+```scala
+FileUtils.getTextFromResource("/org/clulab/glove/glove.840B.300d.txt")
+```
+```scala
+val stream = classLoader.getResourceAsStream("/org/clulab/glove/glove.42B.300d.txt")
+```
+```scala
+Factuality.loadFromResource("/org/clulab/facuality/models/FTrainFDevScim3.rnn")
+```
 
 ## For Model Writers
 
