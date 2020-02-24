@@ -60,6 +60,20 @@ Factuality.loadFromResource("/org/clulab/facuality/models/FTrainFDevScim3.rnn")
 
 ## For Model Writers
 
+Each model in the Artifactory repository should be managed by one `sbt`-style project (or subproject) in a
+GitHub repository.  One example is the [clulab/factuality](https://github.com/clulab/factuality) GitHub
+repository, which contains a [factuality-models](https://github.com/clulab/factuality/tree/master/factuality-models)
+`sbt`-subproject to manage a large model.  It is often a single file that is managed, so dedicating an entire
+GitHub repository to the task is excessive.  Therefore, some smaller library dependencies are handled within the [clulab/research](https://github.com/clulab/research) repository.  Two specific examples
+are [glove-42b-300d](https://github.com/clulab/research/tree/master/glove-42b-300d) and [glove-840b-300d](https://github.com/clulab/research/tree/master/glove-840b-300d).  Consequently, the same [clulab/research](https://github.com/clulab/research) repository contains an additional [artifactory](https://github.com/clulab/research/tree/master/artifactory) project which serves as a template for additional
+projects, whether they will be added to the research repository or turned into independent projects.
+
+The [README.md](https://github.com/clulab/research/blob/master/artifactory/README.md) file in the [artifactory](https://github.com/clulab/research/tree/master/artifactory) sub-project of the [clulab/research](https://github.com/clulab/research) repository explains where model files should be placed in a project's
+directory structure, which few files need to be edited to describe a new model, and then which commands
+are necessary for getting the model released.  The code for "doing" the release is located in `build.sbt`.
+After everything is prepared, the same command (`sbt release`) that is usually used to publish packages
+to maven is used instead to publish them to the lab's server running Artifactory.  Upon successful completion
+of the process, models should be available to readers as described above.
 
 ## For Administrators
 
