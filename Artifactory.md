@@ -99,9 +99,9 @@ Configuration was informed by advice from [https://inthecheesefactory.com/blog/h
 
 ### Integration
 
-The lab has, in addition to Artifactory, an instance of Jenkins running for continuous integration.  It executes unit
-tests for some projects, including [eidos](https://github.com/clulab/eidos), [reach](https://github.com/clulab/reach),
+The lab has, in addition to Artifactory, an running instance of Jenkins, which provides continuous integration.  It
+executes unit tests for some projects, including [eidos](https://github.com/clulab/eidos), [reach](https://github.com/clulab/reach),
 and [processors](https://github.com/clulab/processors).  It also runs on river with a reverse proxy.  Consequently,
-Jenkins has a difficult time speaking to Artifactory, at least when Docker's default network bridge is used.  Our isntance
-of Jenkins can't execute the unit tests with library dependencies from our instance of Artifactory.  To fix this...
+Jenkins has a difficult time connecting to Artifactory, at least when Docker's default network bridge is used.
+Our instance of Jenkins can't execute the unit tests with library dependencies from our instance of Artifactory.  To fix this...
 
