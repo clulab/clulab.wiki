@@ -80,6 +80,22 @@ of the release process, models should be available to readers as described above
 
 ### Installation
 
+Artifactory was installed on river based on [instructions](https://www.jfrog.com/confluence/display/JFROG/Installing+Artifactory) found at JFrog.  We're using the OSS
+version from a docker image.  The most important commands are these, which generally need to be run as `sudo`:
+
+```sh
+$ docker pull docker.bintray.io/jfrog/artifactory-oss
+$ docker volume create --name artifactory_volume
+$ docker run --name artifactory_container --restart on-failure -d -v artifactory_volume:/var/opt/jfrog/artifactory -p 8081:8081 artifactory_image
+```
+
+After these commands have been executed, the running instance of Artifactory should be accessible via web browser at [http://river:8081/artifactory/webapp](http://localhost:8081/artifactory/webapp), at least if you are local to the
+server.  To arrange for access at [artifactory.cs.arizona.edu](http://artifactory.cs.arizona.edu:8081/artifactory/webapp),
+see lab personnel and ask them to set up a reverse proxy.
+
+
+
+
 ### Configuration
 
 ### Integration
