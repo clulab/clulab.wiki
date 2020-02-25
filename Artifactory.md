@@ -95,7 +95,23 @@ see lab personnel and ask them to set up a reverse proxy.
 
 ### Configuration
 
-Configuration was informed by advice from [https://inthecheesefactory.com/blog/how-to-setup-private-maven-repository/en](https://inthecheesefactory.com/blog/how-to-setup-private-maven-repository/en) which is no longer accessible.
+Configuration was informed by advice from [https://inthecheesefactory.com/blog/how-to-setup-private-maven-repository/en](https://inthecheesefactory.com/blog/how-to-setup-private-maven-repository/en), which includes many screen shots and
+instructions down to the click level.  Here are the basic steps that are applicable to us:
+
+1. Access artifactory at [http://artifactory.cs.arizona.edu:8081/artifactory/webapp](http://artifactory.cs.arizona.edu:8081/artifactory/webapp).
+1. Log in as the administrator using the default password.
+1. Change the default password by going to Admin -> Users -> Change password, etc.
+1. Create a group for contributors.
+1. Set permissions for contributors.
+1. Add users and distribute them into groups, including yourself as contributor.
+1. In the general configuration settings set the file upload maximum size to 10GB or so.
+1. Find the setting to allow anonymous access to repositories so that the public can download dependencies.
+1. Create repositories.  We are using the `sbt` option.
+1. Log off as administrator and log back on as yourself.
+1. Generate an encrypted password which you will need too reference from your `build.sbt` file in order to
+release to this repository.
+1. Use the [artifactory project template](https://github.com/clulab/research/tree/master/artifactory) described
+above to prepare your first model
 
 ### Integration
 
