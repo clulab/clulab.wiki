@@ -81,7 +81,7 @@ of the release process, models should be available to readers as described above
 ### Installation
 
 Artifactory was installed on river based on [instructions](https://www.jfrog.com/confluence/display/JFROG/Installing+Artifactory) found at JFrog.  We're using the OSS
-version from a docker image.  The most important commands are these, which generally need to be run as `sudo`:
+version from a Docker image.  The most important commands are these, which generally need to be run as `sudo`:
 
 ```sh
 $ docker pull docker.bintray.io/jfrog/artifactory-oss
@@ -93,9 +93,15 @@ After these commands have been executed, the running instance of Artifactory sho
 server.  To arrange for access at [artifactory.cs.arizona.edu](http://artifactory.cs.arizona.edu:8081/artifactory/webapp),
 see lab personnel and ask them to set up a reverse proxy.
 
-
-
-
 ### Configuration
 
+Configuration was informed by advice from [https://inthecheesefactory.com/blog/how-to-setup-private-maven-repository/en](https://inthecheesefactory.com/blog/how-to-setup-private-maven-repository/en) which is no longer accessible.
+
 ### Integration
+
+The lab has, in addition to Artifactory, an instance of Jenkins running for continuous integration.  It executes unit
+tests for some projects, including [eidos](https://github.com/clulab/eidos), [reach](https://github.com/clulab/reach),
+and [processors](https://github.com/clulab/processors).  It also runs on river with a reverse proxy.  Consequently,
+Jenkins has a difficult time speaking to Artifactory, at least when Docker's default network bridge is used.  Our isntance
+of Jenkins can't execute the unit tests with library dependencies from our instance of Artifactory.  To fix this...
+
