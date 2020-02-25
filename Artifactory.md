@@ -102,10 +102,10 @@ Configuration was informed by advice from [https://inthecheesefactory.com/blog/h
 The lab provides, in addition to Artifactory, a running instance of Jenkins for continuous integration.
 It executes unit tests for some projects, including [eidos](https://github.com/clulab/eidos),
 [reach](https://github.com/clulab/reach), and [processors](https://github.com/clulab/processors).  Like Artifactory,
-it also runs on river with a reverse proxy.  Consequently, Jenkins has a difficult time connecting to Artifactory,
-at least when Docker's default network bridge is used.  Our instance of Jenkins can't execute the unit tests with
-library dependencies from our instance of Artifactory.  The [https://docs.docker.com/network/network-tutorial-standalone/](https://docs.docker.com/network/network-tutorial-standalone/) page describes quite well what to do in situation
-like this.  The following commands (with additional assistance from `sudo`) has been used to remedy the problem:
+it also runs on river with a reverse proxy.  As a side effect, Jenkins has a difficult time connecting to Artifactory,
+at least when Docker's default network bridge is used: our instance of Jenkins can't execute the unit tests with
+library dependencies from our instance of Artifactory.  The [Bridge network tutorial](https://docs.docker.com/network/network-tutorial-standalone/) page describes quite well what to do in situations
+like this.  The following commands (with additional assistance from `sudo`) have been used to remedy the problem:
 # Add something about renaming artifactory-container
 
 ```sh
@@ -116,6 +116,7 @@ $ docker network connect river-net artifactory.cs.arizona.edu
 # Connect the jenkins container to the new bridge.
 $ docker network connect river-net jenkins
 # Check on the consequences.
+
 $ docker network inspect river-net
 # Disconnect artifactory from the old bridge.
 $ docker network disconnect bridge artifactory.cs.arizona.edu
