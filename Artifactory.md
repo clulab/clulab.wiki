@@ -80,7 +80,7 @@ of the release process, models should be available to readers as described above
 
 ### Installation
 
-Artifactory was installed on river based on [instructions](https://www.jfrog.com/confluence/display/JFROG/Installing+Artifactory) found at JFrog.  We're using the OSS
+Artifactory was installed on `river` based on [instructions](https://www.jfrog.com/confluence/display/JFROG/Installing+Artifactory) found at JFrog.  We're using the OSS
 version from a Docker image.  The most important commands are these, which generally need to be run as `sudo`:
 
 ```sh
@@ -118,7 +118,7 @@ above to prepare your first model
 The lab provides, in addition to Artifactory, a running instance of Jenkins for continuous integration.
 It executes unit tests for some projects, including [eidos](https://github.com/clulab/eidos),
 [reach](https://github.com/clulab/reach), and [processors](https://github.com/clulab/processors).  Like Artifactory,
-it also runs on river with a reverse proxy.  As a side effect, Jenkins has a difficult time connecting to Artifactory,
+it also runs on `river` with a reverse proxy.  As a side effect, Jenkins has a difficult time connecting to Artifactory,
 at least when Docker's default network bridge is used: our instance of Jenkins can't execute the unit tests with
 library dependencies from our instance of Artifactory.  The [Bridge network tutorial](https://docs.docker.com/network/network-tutorial-standalone/) page describes quite well what to do in situations
 like this.  The following commands (with additional assistance from `sudo`) have been used to remedy the situation:
