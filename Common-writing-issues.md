@@ -77,4 +77,6 @@ As an example, a paper that follows this structure is here: https://www.aclweb.o
 
 ### 6. Advice from other people
 
-[Novelist Cormac McCarthy’s tips on how to write a great science paper](https://www.nature.com/articles/d41586-019-02918-5)
+1. [Novelist Cormac McCarthy’s tips on how to write a great science paper](https://www.nature.com/articles/d41586-019-02918-5)
+2. Mihai's [recommended readings on this topic](http://surdeanu.info/mihai/prospective.php) to prospective students. 
+3. Google's technical writing course, [part one](https://developers.google.com/tech-writing/one) and [part two](https://developers.google.com/tech-writing/two).
