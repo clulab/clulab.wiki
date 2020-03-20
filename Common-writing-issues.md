@@ -93,7 +93,7 @@ As an example, a paper that follows this structure is here: https://www.aclweb.o
 
 2. "data" is plural, "datum" is singular (to refer to a generic item in the set of data).
 
-### 5. Other errors
+## 5. Other errors
 
 1. Never ever use an acronym without defining it first. Even if it is something obvious to you like NLP.
 
@@ -105,7 +105,7 @@ As an example, a paper that follows this structure is here: https://www.aclweb.o
 - Expand numerals if they are less than 10 (e.g., use FOUR instead of 4) but not for numbers more than 10. (e.g., 58 is 58 and you don’t need to say “fifty eight”)
 
 
-### General advice
+## 6. General advice
 - Don’t patronize your NLP readers. For example, if you are working on an LSTM, don't include a picture of the well-known LSTM architecture. However, if you have a new architecture, definitely explain it.
 - After working on a paper for a day, put it aside and look at it two days later.
 - Usually students err at the side of caution, i.e., including too much low-level information. Make sure this does not drown the take-home message you hope to send with your paper. Implementation details can be included in the GitHub repo for the code behind the paper.
@@ -117,7 +117,7 @@ As an example, a paper that follows this structure is here: https://www.aclweb.o
 - Don’t make your claims too strong, unless you have strong evidence to support them.
 - Don't say "this is the proof that" unless you are deriving a mathematical proof. In our line of work "empirical demonstration/validation of the hypothesis/idea" might be a better choice.
 
-### 6. Advice from other people
+## 7. Advice from other people
 
 1. [Novelist Cormac McCarthy’s tips on how to write a great science paper](https://www.nature.com/articles/d41586-019-02918-5)
 2. Mihai's [recommended readings on this topic](http://surdeanu.info/mihai/prospective.php) to prospective students. 
