@@ -16,7 +16,8 @@ The most common structure for an empirical NLP paper in CS (but by no means the 
 7. Conclusion: take home message.
 
 ### Abstract
--   If you use percentages always mention if they are  are relative or absolute
+- Do not ["bury the lere"](https://en.wiktionary.org/wiki/bury_the_lede#English): say what you do, and what results you obtained. 
+- If you use percentages for your results always mention if they are  are relative or absolute.
 
 ### Introduction
 
@@ -24,28 +25,26 @@ Very often, the hardest section to write is the Introduction. Because of this, I
 1. First paragraph: what problem are you working on. Why is it important, and why is it hard.
 2. Second paragraph: a summary of your contribution in plain English. This paragraph should be understandable to a scientist that may not be exactly in your field. Thus, minimize NLP/ML jargon as much as possible. 
 3. Third paragraph (optional): a more technical description of the paper, if the above paragraph was not sufficient to explain why your work is so cool. This is to get the NLP readers excited about your work. 
-4. Contributions: an itemized list of the contributions of this paper. Make this as specific as you can, so it is crystal clear to anybody who reads it what the contribution of this work is. Aim for around three items here.
-5.Don't bury the lede- Get to your point in the first page itself.
+4. Contributions: an itemized list of the contributions of this paper. Make this as specific as you can, so it is crystal clear to anybody who reads it what the contribution of this work is. Aim for around three items here. Again, don't bury the lede: get to your point in the contributions and the previous paragraphs!
 6. Don’t include an overview section in the intro section for an 8 page long paper. Same for conference presentations, you don’t need an overview slide.
 
 
 ### Related work
 - Start with related work/prior art search even before you start to code. You don't want to re-invent the wheel.
 - Also this helps for scoops: situations where something very similar to your work was just published by someone else. This happens a lot when you are trying to beat a leaderboard.
-- Its written `Miller et al., 1990` if you ever have to write it by hand. Ideally bibliography should take care of this.
+- It is written `Miller et al., 1990` if you ever have to write it by hand. Ideally bibliography should take care of this.
 
 ### Results
-- Don't just say one line about your results. Try to explain why the results are different between the systems.
-- Don’t make up a nice story if you cant support it with results. Just be honest
-- Include an ablation test i.e remove one contribution at a time.
-- Your approach/contribution can be a collection of things. Its ok that one alone is not great, but is combinedly great.
+- Don't just say one line about your results. Try to explain why the results are different between the methods discussed. Don’t make up a nice story if you can't support it with results. Just be honest.
+- Include an analysis of your best method(s). Include an ablation test i.e., remove one contribution at a time. Include a qualitative error analysis, e.g., on a sample of data points, what are the most significant classes of errors?
+- Your approach/contribution can be a collection of things that should be highlighted in your results. Not all results have to be positive; sometimes important insights come from negative results.
 
 ### Figures
-- The captions of your figures must be self contained. i.e if a reviewer is going to read ONLY your captions (and not the paper in detail) he should still be able to get a rough idea of what that figure/table is about.
+- The captions of your figures must be self contained. That is, if a reviewer is going to read ONLY your captions (and not the paper in detail) she should still be able to get a rough idea of what that figure/table is about.
 
 ### References
-- Try to use bibtex
-- Try to use reference from the proceedings of a well known conference, instead of from arxiv if possible. Gives more authenticity and saves the reviewer the pain of confirming the importance of the reference.
+- Always use BibTeX.
+- Try to use references from the proceedings of known conferences rather than from arXiv. This validates the work cited more than a reference from arXiv, which may point to unreviewed work. 
 
 As an example, a paper that follows this structure is here: https://www.aclweb.org/anthology/K17-1009 
 
@@ -59,7 +58,9 @@ As an example, a paper that follows this structure is here: https://www.aclweb.o
 
 4. Never use "many". Use the exact number or "several". For example, you should say "We analyze and examine the effect of such techniques on several datasets" or "3 datasets" instead of "many datasets".
 
-5. Avoid 'selfish' adjectives. Eg: "well, interesting". An "interesting example" might be interesting to you only, not to others. "Correlates with" is better than "correlates well with".
+5. Avoid 'selfish' adjectives such as "well, interesting". An "interesting example" might be interesting to you only, not to others. In general, minimize the use of adjectives in the paper. The paper should speak through its contribution not adjectives. 
+
+6. "Correlates with" is better than "correlates well with".
 
 
 ## 3. Common punctuations and abbreviations
@@ -107,20 +108,18 @@ As an example, a paper that follows this structure is here: https://www.aclweb.o
 ### General advice
 - Don’t patronize your readers, if you are working on LSTM, don't include a picture of LSTM. However, if you have a new architecture, definitely explain it.
 - After working on a paper for a day, put it aside and look at it 2 days later.
-- Usually students err at the side of caution, i.e wayyyy too much information. Don't.
-- Tuning: Less tuning means you have more confidence in your model. Try to tune the learning rate to the maximum. Even optimizers are optional.
-- Technical writing is not literature. People are coming to your paper not to find your literary skills, but to find what you have come up with new.
-- Ideas wise you might start with one, and end with other, but thats ok.
+- Usually students err at the side of caution, i.e., wayyyy too much information. Don't.
+- Technical writing is not literature. People are coming to your paper not to find your literary skills, but to find what your contribution is.
 - There is a school of thought which even suggests you should write the entire paper before starting to implement it.
-- While writing the paper it is a good idea to start with results section (and get it reviewed by your advisor or someone who knows the work). That will give you a clear cut tangible platform to stand/of what the crux of your paper is.
+- While writing the paper it is a good idea to start with the results section (and get it reviewed by your advisor or someone who knows the work). That will give you a clear plan for the rest of the paper.
 - Always use a segue: don't hit your reader with a sudden change of topic. Ease the reader into why you are changing the topic.
-- Always use active voice instead of passive voice. e.g., ``An example can be seen in Table1`` is wrong. use ``We show the example in Table 1``. This shows the reviewer that you are boldly taking up responsibility for your work.
-- Don’t make your claims too strong...hedge always (e.g.,use `incorrect` instead of `wrong`. `Wrong` is too strong a word.)
-- Don't say ``this is the proof that`` unless you are deriving a mathematical proof. In our line of work `empirical demonstration of the hypothesis` might be a better choice.
+- Try to use active voice instead of passive voice. For example, "An example can be seen in Table 1" is not ideal. Use instead "We show an example in Table 1", or "Table 1 shows an example". This is simpler language that is easier to read.
+- Don’t make your claims too strong, unless you have strong evidence to support them.
+- Don't say "this is the proof that" unless you are deriving a mathematical proof. In our line of work "empirical demonstration/validation of the hypothesis/idea" might be a better choice.
 
 ### 6. Advice from other people
 
 1. [Novelist Cormac McCarthy’s tips on how to write a great science paper](https://www.nature.com/articles/d41586-019-02918-5)
 2. Mihai's [recommended readings on this topic](http://surdeanu.info/mihai/prospective.php) to prospective students. 
 3. Google's technical writing course, [part one](https://developers.google.com/tech-writing/one) and [part two](https://developers.google.com/tech-writing/two).
-4. [writing samples from clulab](https://github.com/clulab/writing-samples)
+4. [Writing samples from clulab](https://github.com/clulab/writing-samples)
