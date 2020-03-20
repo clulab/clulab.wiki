@@ -106,9 +106,9 @@ As an example, a paper that follows this structure is here: https://www.aclweb.o
 
 
 ### General advice
-- Don’t patronize your readers, if you are working on LSTM, don't include a picture of LSTM. However, if you have a new architecture, definitely explain it.
-- After working on a paper for a day, put it aside and look at it 2 days later.
-- Usually students err at the side of caution, i.e., wayyyy too much information. Don't.
+- Don’t patronize your NLP readers. For example, if you are working on an LSTM, don't include a picture of the well-known LSTM architecture. However, if you have a new architecture, definitely explain it.
+- After working on a paper for a day, put it aside and look at it two days later.
+- Usually students err at the side of caution, i.e., including too much low-level information. Make sure this does not drown the take-home message you hope to send with your paper. Implementation details can be included in the GitHub repo for the code behind the paper.
 - Technical writing is not literature. People are coming to your paper not to find your literary skills, but to find what your contribution is.
 - There is a school of thought which even suggests you should write the entire paper before starting to implement it.
 - While writing the paper it is a good idea to start with the results section (and get it reviewed by your advisor or someone who knows the work). That will give you a clear plan for the rest of the paper.
