@@ -16,7 +16,7 @@ The most common structure for an empirical NLP paper in CS (but by no means the 
 7. Conclusion: take home message.
 
 ### Abstract
-- Do not ["bury the lere"](https://en.wiktionary.org/wiki/bury_the_lede#English): say what you do, and what results you obtained. 
+- Do not ["bury the lede"](https://en.wiktionary.org/wiki/bury_the_lede#English): say what you do, and what results you obtained. 
 - If you use percentages for your results always mention if they are  are relative or absolute.
 
 ### Introduction
