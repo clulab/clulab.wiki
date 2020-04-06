@@ -76,6 +76,22 @@ to maven is used instead to publish them to the lab's server running Artifactory
 about the `release plugin` for `sbt` can be found on the [processor's wiki](https://github.com/clulab/processors/wiki/How-to-use-the-sbt-release-plugin).  Upon successful completion
 of the release process, models should be available to readers as described above.
 
+Model writers need to have an Artifactory account in order to upload their files, so when the model is ready
+for release, have someone from the lab create an account for you.  You should be added to the `contributors`
+group.  You need to [log in](http://artifactory.cs.arizona.edu:8081/artifactory/webapp), possibly to change your
+password right away, but also to access the credentials that will be used in the release process instead of the
+password.  Click on "Artifacts" in the dark grey area on the left side of the window.  Then in the upper right
+corner you should see "Set Me Up", which you should also click.  Another window will open and in that you are
+asked to "Type Password".  Do that and click on adjacent arrow.  Further down the page you should then see
+text like
+```
+credentials += Credentials("Artifactory Realm", "river.cs.arizona.edu", "<USERNAME>", "<PASSWORD>")`
+```
+with your USERNAME filled in and a long token where the PASSWORD should be.  It is that token which should
+be used in the `.credentials` file that is described in [build.sbt](https://github.com/clulab/research/blob/master/artifactory/build.sbt) of the sample
+[artifactory](https://github.com/clulab/research/tree/master/artifactory) project.
+
+
 ## For Administrators
 
 ### Installation
