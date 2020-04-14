@@ -4,7 +4,7 @@ An unordered (?) list of projects that can be worked on, ideally with a "point o
 
 ## Research-Oriented
 
-- **Rule-based NER implemented in Odin (for time, dates, and other regular entities) ** (Mihai).
+- **Rule-based NER implemented in Odin (for time, dates, and other regular entities)** (Mihai).
 
 - **Compress word embeddings using an auto-encoder** (Mihai).
 
