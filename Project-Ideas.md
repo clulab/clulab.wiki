@@ -4,9 +4,9 @@ An unordered (?) list of projects that can be worked on, ideally with a "point o
 
 ## Research-Oriented
 
-- **Rule-based NER implemented in Odin (for time, dates, and other regular entities)** (Mihai).
+- **Rule-based NER implemented in Odin (for time, dates, and other regular entities)** (Marco/Keith/Mihai).
 
-- **Compress word embeddings using an auto-encoder** (Mihai). See: https://aaai.org/ojs/index.php/AAAI/article/view/4692
+- **Compress word embeddings using an auto-encoder** (Mihai). See: https://aaai.org/ojs/index.php/AAAI/article/view/4692, web.stanford.edu/class/archive/cs/cs224n/cs224n.1184/reports/997.pdf, aclweb.org/anthology/W19-4328, arxiv.org/pdf/1906.05807.pdf
 
 - **Cross-sentence causal relation extraction** (Becky/Andrew/Fan): Many causal relations expressed in text are *not* contained within a single sentence.  Further, the causal connection is not often explicitly marked (i.e., ... As a result, ...).  This project is aimed at finding cross-sentence causal relations, where the cause and effect are in different sentences.  Ideally, the project will make use of the capabilities of Eidos, and potentially previous work on causal embeddings.
     - odin cross-sentence mentions with embedding constraints
