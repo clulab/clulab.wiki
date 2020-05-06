@@ -1,3 +1,11 @@
+# To run on the GPU
+
+Edit this file:
+
+`https://github.com/clulab/processors/blob/master/main/build.sbt`
+
+and set the `fatdynet` version to `0-cuda.2.6-SNAPSHOT`. 
+
 # Building the LM
 
 Note: minimally, this LM is a wrapper for GloVe embeddings. But it can be pretrained for next word prediction, so it becomes contextualized embeddings. First, edit this config file:
