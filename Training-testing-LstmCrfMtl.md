@@ -6,3 +6,13 @@ https://github.com/clulab/processors/blob/master/main/src/main/resources/rnnlm-e
 
 Importantly, make sure that `mandatoryWords` contains the list of words in your training dataset(s) (not testing!) and their frequencies.
 
+You might also tune these values: `charEmbeddingSize`, `charRnnStateSize`, `wordRnnStateSize`.
+
+Currently, `doTrain` is set to `false`, which means it is not doing any pretraining. I recommend letting it be `false`. I haven't seen major improvements from this, and this process takes days.
+
+Also, importantly, the param `model` indicates the model fine name.
+
+Once this is set, build your own LM with the command:
+
+`sbt 'runMain org.clulab.lm.RnnLMTrain'`
+
