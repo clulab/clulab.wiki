@@ -4,7 +4,16 @@ Edit this file:
 
 `https://github.com/clulab/processors/blob/master/main/build.sbt`
 
-and set the `fatdynet` version to `0-cuda.2.6-SNAPSHOT`. 
+and set the `fatdynet` version to `0-cuda.2.6-SNAPSHOT`.
+
+
+# To run on HPC
+
+Build a fat jar with the command:
+
+`sbt assembly`
+
+This will create a single jar file with all the dependencies packaged in. Find the jar under `target/`. Copy this file to the HPC disk, and run with the `java -cp <JAR FILE>` command. 
 
 # Building the LM
 
