@@ -37,6 +37,19 @@ on      O
 ...
 ```
 
+Lastly, edit the `main` method of the `LstmCrfMtl` class, and make sure that: `runMode` is set to "train", `configName` is set to `mtl-en-ner` (for NER), and `modelName` is set to whatever you want your model(s) to be named. 
+
+Run it with the command:
+
+`sbt 'runMain org.clulab.sequences.LstmCrfMtl'`
+
+This will train the NER model and save one model after each epoch. It will also report performance (accuracy!) after each epoch. To get the official CoNLL score, use the CoNLL scores here: `scripts/conlleval`. For example, to get the official CoNLL scores after epoch 2, run:
+
+`scripts/conlleval < task1.dev.output.2`
+
+To test on the formal test partition, change: `runMode` to "test", and `modelName` to the model from the best epoch on dev. For example, if the best epoch was epoch 2, set `modelName` to `mtl-en-ner-epoch2`. 
+
+
 
 
 
