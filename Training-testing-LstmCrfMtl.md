@@ -16,3 +16,4 @@ Once this is set, build your own LM with the command:
 
 `sbt 'runMain org.clulab.lm.RnnLMTrain'`
 
+This should take 3 - 4 minutes (without pretraining). The output is two files: `rnnlm.rnn` and `rnnlm.x2i` (the prefix of these files is whatever you set `model` to). The former file contains the DyNet parameters. The latter contains the vicabularies.
