@@ -1,5 +1,5 @@
 # A (Pretty Comprehensive) List of Tutorials from AI/ML/NLP Top Conferences
-Here is a pretty comprehensive list of all tutorials from AI/ML/NLP top conferences, from 2010 to 2019, including 
+Here is a pretty comprehensive list of all tutorials from AI/ML/NLP top conferences (see the end of the page), from 2010 to 2019, including 
 * ICML, ACL, NAACL, EMNLP, AAAI, IJCAI and sometimes SIGIR. 
 
 The tutorials are organized by the year. In each year, I further categorize all tutorials into the following types (disclaimer: the categorization is not perfect, because sometimes it is hard to determine which category a tutorial belongs to.): 
@@ -86,3 +86,5 @@ Therefore, I think these tutorials are very good in that:
 
 ## Contribute to maintaining the list:
 The tutorials are listed and presented by a mind map (drawn in the software "xmind"). I upload both a PNG image and the raw xmind file on the page. If anyone wants to modify this file, please download the xmind file and open it in the xmind software and modify it.
+
+![](https://github.com/clulab/clulab/blob/master/attachment/top_conference_tutorials.png?raw=true)
