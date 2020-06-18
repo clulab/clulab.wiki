@@ -9,6 +9,11 @@ The tutorials are organized by the year. In each year, I further categorize all 
 * real-word/specific problem (studies the nature of a particular/particular type of problem)
 * techniques on problems (apply a specific method to a problem). 
 
+## View the list:
+View the list by right-click -> open image in new tab:
+![](https://github.com/clulab/clulab/blob/master/attachment/top_conference_tutorials.png?raw=true)
+
+
 ## Why I list the tutorials
 As far as I observe, the tutorials are usually
 * not hard to understand
@@ -85,6 +90,5 @@ Therefore, I think these tutorials are very good in that:
 
 
 ## Contribute to maintaining the list:
-The tutorials are listed and presented by a mind map (drawn in the software "xmind"). I upload both a PNG image and the raw xmind file on the page. If anyone wants to modify this file, please download the xmind file and open it in the xmind software and modify it.
+The tutorials are listed and presented by a mind map (drawn in the software "xmind"). I upload both a PNG image and the raw xmind file on the page. If anyone wants to modify this file, please download the xmind file and open it in the xmind software and modify it (both files are in the clulab/clulab/attachment/ folder).
 
-![](https://github.com/clulab/clulab/blob/master/attachment/top_conference_tutorials.png?raw=true)
