@@ -14,12 +14,16 @@ View the list by right-click -> open image in new tab:
 ![](https://github.com/clulab/clulab/blob/master/attachment/top_conference_tutorials.png?raw=true)
 
 ## Topics in NLP
-The categorization of the raw list above is very coarse, and might not be very informative. Therefore I attach a second list that has the relationship of the NLP topics. According to multiple references (e.g., [this lecture note](https://www.cs.jhu.edu/~jason/465/PDFSlides/lect35-future.pdf) and [this book](http://aima.cs.berkeley.edu/)), the three fundamental questions of computational linguistics are: formalism (how to represent knowledge), efficient computing (how to make use of the knowledge) and learning. I also include the sub-fields of NLP in this fine grained categorization. These sub-fields are collected from: top conference tracks, wikipedia ([1](https://en.wikipedia.org/wiki/Natural_language_processing), [2](https://en.wikipedia.org/wiki/Outline_of_natural_language_processing)) and some online discussion. 
+The categorization of the raw list above is very coarse, and might not be very informative. Therefore I attach a second list that has the relationship of the NLP topics. According to multiple references (e.g., [this lecture note](https://www.cs.jhu.edu/~jason/465/PDFSlides/lect35-future.pdf) and [this book](http://aima.cs.berkeley.edu/)), the three fundamental questions of computational linguistics are: formalism (how to represent knowledge), efficient computing (how to make use of the knowledge) and learning. I also include the sub-fields of NLP in this fine grained categorization. These sub-fields are collected from: top conference tracks, wikipedia ([1](https://en.wikipedia.org/wiki/Natural_language_processing), [2](https://en.wikipedia.org/wiki/Outline_of_natural_language_processing)) and some online discussion (View the list by right-click -> open image in new tab). 
+![](https://github.com/clulab/clulab/blob/master/attachment/relationship_of_NLP_topics.png?raw=true)
 
 ## Tutorials clustered by fine-grained categorization
 I reorganized the tutorials by the fine-grained categorization. Note that:
 * I mainly concentrate on the fundamental aspects of NLP/ML (formalism, efficient computing and learning).There are many application fields (apply AI to a particular field, such as AI + health care, AI + traffic management) that I do not list in the graph.
 * There are many fancy learning concepts, such as Bayesian learning, variational learning, spectral learning, metric learning, reinforcement learning. It is either that I do not know them well, or I am not sure they are helpful to my problems, so that I did not list them comprehensively. 
+
+View the list by right-click -> open image in new tab:
+![](https://github.com/clulab/clulab/blob/master/attachment/tutorials_clustered_by_topics.png?raw=true)
 
 ## Why I list the tutorials
 As far as I observe, the tutorials are usually
