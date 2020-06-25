@@ -21,6 +21,7 @@ The categorization of the raw list above is very coarse, and might not be very i
 I reorganized the tutorials by the fine-grained categorization. Note that:
 * I mainly concentrate on the fundamental aspects of NLP/ML (formalism, efficient computing and learning).There are many application fields (apply AI to a particular field, such as AI + health care, AI + traffic management) that I do not list in the graph.
 * There are many fancy learning concepts, such as Bayesian learning, variational learning, spectral learning, metric learning, reinforcement learning. It is either that I do not know them well, or I am not sure they are helpful to my problems, so that I did not list them comprehensively. 
+* Some topics that I think I may not work on in the near future (sigh) such as sentiment analysis, etc, are not included. 
 
 View the list by right-click -> open image in new tab:
 ![](https://github.com/clulab/clulab/blob/master/attachment/tutorials_clustered_by_topics.png?raw=true)
