@@ -4,7 +4,11 @@ An unordered (?) list of projects that can be worked on, ideally with a "point o
 
 ## Research-Oriented
 
-- **Rule-based NER implemented in Odin (for time, dates, and other regular entities)** (Mihai/Steve).
+- **Improvements to our NLP library**:
+> - Rule-based NER implemented in Odin (for time, dates, and other regular entities) (Mihai/Steve).
+> - Deterministic coreference resolution (Mihai).
+> - Multi-lingual processors (Mihai).
+> - Merging datasets for SRL: PropBank + OntoNotes (Mihai).
 
 - **Compress word embeddings using an auto-encoder** (Marco/Keith/Mihai). See: https://aaai.org/ojs/index.php/AAAI/article/view/4692, web.stanford.edu/class/archive/cs/cs224n/cs224n.1184/reports/997.pdf, aclweb.org/anthology/W19-4328, arxiv.org/pdf/1906.05807.pdf
 
@@ -26,6 +30,8 @@ An unordered (?) list of projects that can be worked on, ideally with a "point o
 - **Contextualized embeddings at different levels of abstraction** (Mihai): a generalization of FLAIR.
 
 - **Analyze societal biases encoded in contextualized embedding** (Mihai).
+
+- **Revisit DIRT using transformers** (Mihai).
 
 ## Software-Oriented
 
