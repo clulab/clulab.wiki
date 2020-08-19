@@ -33,6 +33,8 @@ An unordered (?) list of projects that can be worked on, ideally with a "point o
 
 - **Revisit DIRT using transformers** (Mihai).
 
+- **Cross-domain embeddings** - revisit the cross-language embeddings but for multiple domains rather than different languages. Seems to be a harder problem (Becky/Marco/Mihai).
+
 ## Software-Oriented
 
 - **Compare Dynet and PyTorch on the JVM** (Mihai/Keith): this may lead to rewriting some of processors code to use Nexus (the PyTorch) Scala wrapper rather than our own fatdynet.
