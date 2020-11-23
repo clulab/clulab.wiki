@@ -116,6 +116,9 @@ As an example, a paper that follows this structure is here: https://www.aclweb.o
 - Try to use active voice instead of passive voice. For example, "An example can be seen in Table 1" is not ideal. Use instead "We show an example in Table 1", or "Table 1 shows an example". This is simpler language that is easier to read.
 - Don’t make your claims too strong, unless you have strong evidence to support them.
 - Don't say "this is the proof that" unless you are deriving a mathematical proof. In our line of work "empirical demonstration/validation of the hypothesis/idea" might be a better choice.
+- Avoid colloquial language, e.g., use "such as" instead of "like".
+- Citations go at the end of the statement not in the middle. That is, use "it has been shown that X (citation)" rather than "it has been shown (citation) that X".
+- The text must be author blind. Do not say "we observed". Say "author et al. observed".
 
 ## 7. Advice from other people
 
