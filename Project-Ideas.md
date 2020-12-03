@@ -37,6 +37,8 @@ An unordered (?) list of projects that can be worked on, ideally with a "point o
 
 - **Temporal expression extraction** - implement a temporal NER using Odin.
 
+- **Deterministic coreference resolution** - reimplement our CL paper in processors.
+
 ## Software-Oriented
 
 - **Compare Dynet and PyTorch on the JVM** (Mihai/Keith): this may lead to rewriting some of processors code to use Nexus (the PyTorch) Scala wrapper rather than our own fatdynet.
