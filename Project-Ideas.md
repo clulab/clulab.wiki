@@ -39,6 +39,8 @@ An unordered (?) list of projects that can be worked on, ideally with a "point o
 
 - **Deterministic coreference resolution** - reimplement our CL paper in processors.
 
+- **MTL with semantic tags in processors** - see: http://www.lrec-conf.org/proceedings/lrec2020/pdf/2020.lrec-1.382.pdf, https://arxiv.org/abs/1808.09716
+
 ## Software-Oriented
 
 - **Compare Dynet and PyTorch on the JVM** (Mihai/Keith): this may lead to rewriting some of processors code to use Nexus (the PyTorch) Scala wrapper rather than our own fatdynet.
