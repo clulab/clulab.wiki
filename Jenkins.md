@@ -1,6 +1,12 @@
+# Contents
+
+* [Install Jenkins](#install-jenkins)
+* [Integrate with GitHub]("#integrate-with-github")
+* [View Unit Test Results]("#install-jenkins")
+
 # Install Jenkins
 
-Note that Jenkins has already been installed on `river`. If you just want to configure one of our GitHub projects to use our installation of Jenkins, jump directly to the "Job Configuration" step. There should be a global credential available that you could use. If it gives you any problem go back to  "Create global credential" to create a new one.
+Note that Jenkins has already been installed on `river`. If you just want to configure one of our GitHub projects to use our installation of Jenkins, jump directly to the [Job Configuration](#job-configuration) step. There should be a global credential available that you could use. If it gives you any problem go back to [Create global credential](#create-global-credential) to create a new one.
 
 ## Create and run the Docker container
 
@@ -98,7 +104,7 @@ In **Build Configuration**:
 * **Mode** =  by Jenkinsfile
 * **Script Path** = jenkinsfile (This value assumes that the jenkinsfile is named "jenkinsfile" and is located at the root of the repository)
 
-Click **Save** 
+Click **Save**
 
 Jenkins will scan the _respository_ in search of jenkinfiles and start a first test if finds any.
 
@@ -154,3 +160,63 @@ pipeline {
     }
 }
 ```
+
+# View Unit Test Results
+
+Unit tests are prone to fail occasionally, and it can be difficult to figure out why without access to their output (and even then it's probably still hard).  This section explains where to find the console output of the unit tests that run on Jenkins.
+
+## GitHub
+When Jenkins is properly configured and running, <span style="color:green">✓</span>s and <span style="color:red">🗙</span>s appear on various GitHub pages, most importantly those related to pull requests, usually near a link to a commit.  There's also a larger badge that appears with the `README.md` file showing the state of the main branch.  For new pull requests, it may be necessary to wait a few minutes before they are visible.
+
+[[https://github.com/clulab/clulab/blob/master/wiki/jenkins/01-jenkinspass.png]]
+
+[[https://github.com/clulab/clulab/blob/master/wiki/jenkins/02-jenkinsfail.png]]
+
+[[https://github.com/clulab/clulab/blob/master/wiki/jenkins/03-jenkinsreadme.png]]
+
+Clicking on the symbols usually opens a small window pane that offers links to details.  Using the links will save a significant amount of navigation, taking you very close to the output.
+
+## Login
+Jenkins is configured with passwords to reserve resources for those who work for the CLU Lab.  If you need access, please contact lab personnel.
+
+[[https://github.com/clulab/clulab/blob/master/wiki/jenkins/04-jenkinslogin.png]]
+
+## Landing
+You should land on a build page.  Test results are normally associated with either a branch or a pull request, so the route to the build page will depend on which kind of link was used.  This doesn't really affect access to the output once you are there, but keep it in mind if you want to return later, perhaps with manual navigation.
+
+[[https://github.com/clulab/clulab/blob/master/wiki/jenkins/05-jenkinsbuild.png]]
+
+There is at least one more possibility.  Although the <span style="color:green">✓</span>s and <span style="color:red">🗙</span>s are preserved for quite some time, the related output is large and therefore periodically culled.  If that has happened, you will likely get a 404 error.  There's not much that can be done about that other than to run the tests again.  If that's not possible, you are unfortunately just too late.
+
+[[https://github.com/clulab/clulab/blob/master/wiki/jenkins/06-jenkins404.png]]
+
+## Navigation
+It is also possible to [log in](http://jenkins.cs.arizona.edu:8090) to Jenkins independently of a specific branch or pull request or even GitHub repository, but if you do so, you should have a good idea of where you are headed.  You will be greeted with a more general screen.  From there you need to pick your repository first (e.g., eidos, the link rather than the adjacent pop-up menu that appears when you hover). 
+
+[[https://github.com/clulab/clulab/blob/master/wiki/jenkins/07-jenkinsmain.png]]
+
+Once at the correct project, you can choose between looking at branches or pull requests by clicking on the corresponding tab.
+
+[[https://github.com/clulab/clulab/blob/master/wiki/jenkins/08-jenkinsbrorpr.png]]
+
+Next you much choose which branch (e.g., master) or pull request (e.g., PR-435) to look at.  Branches are by name and pull requests are by number.  Generally you will want to click on the highlighted blue links rather than the menus that appear when you hover. 
+
+[[https://github.com/clulab/clulab/blob/master/wiki/jenkins/09-jenkinsbranch.png]]
+[[https://github.com/clulab/clulab/blob/master/wiki/jenkins/10-jenkinspr.png]]
+
+Finally, either the branch or pull request may have been built and tested numerous times, so you need to choose by number (or date) which result you are interested in.  This is the tricky part: the numbers occupy only a tiny portion of the screen and it's not obvious that they need to be clicked.  It will usually be the topmost, highest number if you are wanting very recent information and if there is more than one number at all.  Again, generally click on the numbers rather than the pop-up menus that may appear.  You should be taken to the build page.
+
+[[https://github.com/clulab/clulab/blob/master/wiki/jenkins/11-jenkinsstage.png]]
+
+## Console Output
+Finally, either directly or indirectly, you should find a page that offers access to console output, probably a build page.  Bread crumbs near the top should explain how you got there (e.g., logged in to Jenkins, selected the eidos project, decided on the kwalcock/ignoreJava11 branch, and chose build #220).
+
+[[https://github.com/clulab/clulab/blob/master/wiki/jenkins/12-jenkinsbreadcrumbs.png]]
+
+There should be an icon on the left for "Console Output" which opens a page that displays any text that was output to the terminal as the software was built and tested.
+
+[[https://github.com/clulab/clulab/blob/master/wiki/jenkins/13-jenkinsoutput.png]]
+
+It may be useful to start with the summary at the very bottom of the console output.  After reading that you might want to click on the link to the "Full Log" at the top of the page to see the output from the beginning.  One might then search for "[error]" or the name of the test that failed.
+
+[[https://github.com/clulab/clulab/blob/master/wiki/jenkins/14-jenkinslog.png]]
