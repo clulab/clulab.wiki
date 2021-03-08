@@ -2,7 +2,7 @@
 
 * [Install Jenkins](#install-jenkins)
 * [Integrate with GitHub]("#integrate-with-github")
-* [View Unit Test Results]("#install-jenkins")
+* [View Unit Test Results]("#view-unit-test-results")
 
 # Install Jenkins
 
