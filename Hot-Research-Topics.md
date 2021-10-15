@@ -1,7 +1,7 @@
 # What is this page for overall?
 * This page has the topic-based literature reviews/learning notes.
 * These literature reviews/learning notes are composed by the faculties/grad students.
-* These reviews/notes are not necessarily comprehensive, but should be generally interesting to CLU lab researchers. 
+* These reviews/notes are not necessarily super comprehensive, but should be generally interesting to CLU lab researchers. 
 
 # What reviews/notes are accepted?
 * New: Should (as much as possible) include the latest research (usually of the current year). This is because new research topics usually means a lot of open problems and low-hanging fruits. There are much more chances of publications of new research topics compared with old research topics. 
@@ -27,7 +27,6 @@
 # How can I contribute?
 * Write the notes: create your own notes in rmarkdown in [this directory](https://github.com/clulab/clulab/tree/master/HotResearchTopics). 
 * Add the notes you wrote to this page, just like below. Please name it in the manner [year][space][topic].
-* 
 
 # Lists of reviews/notes
 * [2021 Prompt Engineering and Tuning](https://github.com/clulab/clulab/blob/master/HotResearchTopics/2021_PromptTuning.md)
