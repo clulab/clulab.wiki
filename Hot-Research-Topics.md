@@ -21,3 +21,6 @@
 * Write the notes: 
 * Add the notes you wrote to this page: 
 * 
+
+# Lists of reviews/notes
+* [2021 Prompt Engineering and Tuning](https://github.com/clulab/clulab/blob/master/HotResearchTopics/2021_PromptTuning.md)
