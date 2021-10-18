@@ -30,3 +30,4 @@
 
 # Lists of reviews/notes
 * [2021 Prompt Engineering and Tuning](https://github.com/clulab/clulab/blob/master/HotResearchTopics/2021_PromptTuning.md)
+* [2021 Data Augmentation in NLP (in progress)](https://github.com/clulab/clulab/blob/master/HotResearchTopics/2021_DataAugmentation.md)
