@@ -1,0 +1,1 @@
+This page contains the general advice about publishing papers in the NLP field (mostly collected from the past failures in research). 
