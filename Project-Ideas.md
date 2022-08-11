@@ -4,6 +4,8 @@ An unordered (?) list of projects that can be worked on, ideally with a "point o
 
 ## Research-Oriented
 
+- **K-Map projects**: https://github.com/UA-KMAP/kmap-datasets-and-research-problems
+
 - **Improvements to our NLP library**:
 > - Rule-based NER implemented in Odin (for time, dates, and other regular entities) (Mihai/Steve).
 > - Deterministic coreference resolution (Mihai).
