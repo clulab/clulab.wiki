@@ -120,9 +120,11 @@ As an example, a paper that follows this structure is here: https://www.aclweb.o
 - Citations go at the end of the statement not in the middle. That is, use "it has been shown that X (citation)" rather than "it has been shown (citation) that X".
 - The text must be author blind. Do not say "we observed". Say "author et al. observed".
 
-## 7. Advice from other people
+## 7. Advice from other people and other resources
 
 1. [Novelist Cormac McCarthy’s tips on how to write a great science paper](https://www.nature.com/articles/d41586-019-02918-5)
 2. Mihai's [recommended readings on this topic](http://surdeanu.info/mihai/prospective.php) to prospective students. 
 3. Google's technical writing course, [part one](https://developers.google.com/tech-writing/one) and [part two](https://developers.google.com/tech-writing/two).
 4. [Writing samples from clulab](https://github.com/clulab/writing-samples)
+5. [Restrictive vs. nonrestrictive clauses](https://www.grammarly.com/blog/using-that-and-which-is-all-about-restrictive-and-non-restrictive-clauses/)
+
