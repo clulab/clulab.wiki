@@ -127,4 +127,7 @@ As an example, a paper that follows this structure is here: https://www.aclweb.o
 3. Google's technical writing course, [part one](https://developers.google.com/tech-writing/one) and [part two](https://developers.google.com/tech-writing/two).
 4. [Writing samples from clulab](https://github.com/clulab/writing-samples)
 5. [Restrictive vs. nonrestrictive clauses](https://www.grammarly.com/blog/using-that-and-which-is-all-about-restrictive-and-non-restrictive-clauses/)
+6. [Integrating Quotations into Sentences](https://facultyweb.ivcc.edu/rrambo/eng1001/quotes.htm)
+7. [Additional Punctuation Rules When Using Quotation Marks](https://owl.purdue.edu/owl/general_writing/punctuation/quotation_marks/more_quotation_mark_rules.html#:~:text=Use%20a%20comma%20to%20introduce,from%20one%20culture%20to%20another.%22)
+8. [Which vs. That](https://www.writersdigest.com/write-better-fiction/which-vs-that)
 
