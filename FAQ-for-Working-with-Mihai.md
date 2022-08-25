@@ -6,7 +6,7 @@
 
 # Hardware and Software in the Lab
 
-# Mailing Lists
+# Mailing Lists and Calendars
 
 # Requirements for PhD Graduation
 
