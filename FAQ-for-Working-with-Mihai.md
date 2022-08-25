@@ -56,7 +56,9 @@ Take your research seriously:
 - When you agree to something verbally or over email, this is a commitment. For example, written weekly reports means that every week you will prepare weekly progress reports; a good paper draft by next week's meeting means that you are going to prepare a good paper draft by next week's meeting.
 - During regular school times (Fall and Spring semesters) I expect my students to reply to emails within 24 hours. 
 
+TODO: So long and thanks for the PhD
 
+TODO: mental health
 
 # Requirements for PhD Graduation
 
