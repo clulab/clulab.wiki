@@ -53,6 +53,10 @@ Take your research seriously:
 - Classwork and homework are important, doing your TA/grader duties is important; however, nothing is more important to a PhD student than their research.
 - You are responsible for driving your research projects forward, for reading relevant papers, following up your own ideas, and following up on ideas that come up during research meetings.
 - You should have a clear idea about what work you need to do so that you work towards at least one publication at any time. 
+- When you agree to something verbally or over email, this is a commitment. For example, written weekly reports means that every week you will prepare weekly progress reports; a good paper draft by next week's meeting means that you are going to prepare a good paper draft by next week's meeting.
+- During regular school times (Fall and Spring semesters) I expect my students to reply to emails within 24 hours. 
+
+
 
 # Requirements for PhD Graduation
 
