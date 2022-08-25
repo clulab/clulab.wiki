@@ -27,9 +27,32 @@ The CLU lab has a GitHub account here: https://github.com/clulab. Ask Mihai to g
 
 # Scheduling Meetings
 
+In general, Mihai does not have a fixed weekly schedule for individual meetings. This is for two reasons: (a) his schedule changes too much, and (b) most students benefit from the flexibility. For this reason, it is the responsibility of the students to schedule their individual meetings. This can be done by booking a slot in the calendar named "Mihai's Individual Meetings" in the blocks also marked as "Mihai's Individual Meetings." These blocks also indicate if he is available in person, remotely, or both. Mihai will add blocks for the coming week the weekend before. 
+
+For example, here is a block that has been divided into 4 individual meeting slots:
+
+![Calendar example](http://surdeanu.cs.arizona.edu/mihai/calex.png)
+
+Please do not book a meetings outside of these blocks. If you can't find an available slot, email Mihai, and he will find a time (usually within 24h). 
+
+Booking a meeting is a commitment. Please be there and be on time. You can of course cancel meetings, but please do it as much in advance as possible. 
+
 # Meeting Structure
 
+Mihai prefers meetings structured along [Agile principles](https://fellow.app/blog/meetings/agile-meetings-comprehensive-guide-for-leaders/). That is, most meetings should follow this agenda:
+* What did you accomplish since the last time we met?
+* What is on your to-do list for next time?
+* Is there anything blocking your progress?
+* What can I do to help?
+
 # On Criticism
+
+# What Makes a Good PhD?
+
+Take your research seriously:
+- Classwork and homework are important, doing your TA/grader duties is important; however, nothing is more important to a PhD student than their research.
+- You are responsible for driving your research projects forward, for reading relevant papers, following up your own ideas, and following up on ideas that come up during research meetings.
+- You should have a clear idea about what work you need to do so that you work towards at least one publication at any time. 
 
 # Requirements for PhD Graduation
 
