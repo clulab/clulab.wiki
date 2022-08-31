@@ -73,6 +73,8 @@ To the above I would add that you have to take care of your mental health. Resea
 - Go to the gym, or do other physical activity;
 - Find a group of friends outside (or in addition!) to the people in the lab.
 
+Lastly, do not compare your PhD against others (see below for details)! Everybody learns and progresses differently. 
+
 
 # Requirements for PhD Graduation
 
