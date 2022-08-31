@@ -47,6 +47,8 @@ Mihai prefers meetings structured along [Agile principles](https://fellow.app/bl
 
 # On Criticism
 
+It is inevitable 
+
 # What Makes a Good PhD?
 
 Take your research seriously:
