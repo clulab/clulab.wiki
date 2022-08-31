@@ -47,20 +47,32 @@ Mihai prefers meetings structured along [Agile principles](https://fellow.app/bl
 
 # On Criticism
 
-It is inevitable 
+It is inevitable that research directions are criticized by your advisor during meetings. However, please keep in mind that this is not criticism on _you_. Your advisor (as well as the rest of the department) believes in you, and wants you to succeed. However, ideas should be criticized for at least two reasons:
+* The PhD is an environment where ideas can fail safely. Nevertheless, it is important to fail quickly, so you can hopefully converge on a successful idea that leads to publication quickly. 
+* We do not want you to be blindsided by insincere positive comments when you hit the job market. It is your advisor's job to make sure that you are prepared for real jobs, some of which do not have the safety net that the PhD offers.
+
+It is likely that your advisor has been around the block more than you so you should listen to their observations. However, it does not mean that your advisor is always right. You are more than welcome to bring counter arguments to the discussion! Respectful disagreements very often lead to better ideas.
 
 # What Makes a Good PhD?
 
-Take your research seriously:
+On this topic, I will first quote from a few smart people I respect and try to emulate.
+
+[Stephen Kobourov](https://www2.cs.arizona.edu/~kobourov/) says:
+
+"**Take your research seriously**:
 - Classwork and homework are important, doing your TA/grader duties is important; however, nothing is more important to a PhD student than their research.
 - You are responsible for driving your research projects forward, for reading relevant papers, following up your own ideas, and following up on ideas that come up during research meetings.
 - You should have a clear idea about what work you need to do so that you work towards at least one publication at any time. 
 - When you agree to something verbally or over email, this is a commitment. For example, written weekly reports means that every week you will prepare weekly progress reports; a good paper draft by next week's meeting means that you are going to prepare a good paper draft by next week's meeting.
-- During regular school times (Fall and Spring semesters) I expect my students to reply to emails within 24 hours. 
+- During regular school times (Fall and Spring semesters) I expect my students to reply to emails within 24 hours."
 
-TODO: So long and thanks for the PhD
+[Ronald Azuma](https://www.ronaldazuma.com) identifies the following traits as most important for a successful PhD in his famous ["So Long and Thanks for the Ph.D.!”](http://www.cs.unc.edu/~azuma/hitch4.html) essay: initiative, tenacity, flexibility, interpersonal skills, organizational skills, etc. Note that the first three are initiative, tenacity, and flexibility. Not your programming or math skills. All these are learnable if you have the initiative and tenacity. But the probability of completing your PhD goes down considerably without these fundamental traits. 
 
-TODO: mental health
+To the above I would add that you have to take care of your mental health. Research is hard on all of us: there will be days when nothing works; you will receive paper rejections, etc. To manage all this, you have to learn how to disconnect from work. To this end:
+- Try to find a hobby that is not related to your work;
+- Go to the gym, or do other physical activity;
+- Find a group of friends outside (or in addition!) to the people in the lab.
+
 
 # Requirements for PhD Graduation
 
