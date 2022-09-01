@@ -55,7 +55,7 @@ It is inevitable that research directions are criticized by your advisor during 
 
 It is likely that I have been around the block more than you so you should listen to my observations. However, it does not mean that I am always right. You are more than welcome to bring counter arguments to the discussion! Respectful disagreements very often lead to better ideas.
 
-# Admitting what You Do Not Know
+# Admitting what You Do not Know
 
 Natural language processing is heavily inter-disciplinary. It covers computer science, linguistics, math, engineering. Thus, it is practically impossible for anybody (myself included!) to know everything needed for NLP research. Please do not be afraid to tell me that you don't know or understand something! If you tell me, I can try to help. If I don't know what you don't know, there is no way for me to help you.
 
