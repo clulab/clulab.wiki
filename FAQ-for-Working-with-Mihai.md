@@ -1,45 +1,47 @@
 This document aims to answer common questions that incoming PhD/MS students have about working with Mihai. 
 
+The document is written by Mihai, so "I"/"me" means him; "we" means the computer science department. 
+
 # Logistics: Mailing Lists and Calendars
 
 New students should be signed up for the following mailing lists:
 * clulab@list.arizona.edu - List for all people in the lab, including students, staff, and faculty.
 * nlp-read@list.arizona.edu - List for people interested in our NLP reading group. This includes many people outside of the lab, the university, and even the country.
 * clulab-students@list.arizona.edu - List of all students in the lab. This includes students advised by any of the faculty in the lab. No faculty or staff allowed.
-* mihais-cs-students@list.arizona.edu - List of grad students advised by Mihai. Initially, this included only CS students (hence the name), but now has grown to include students from other departments.
+* mihais-cs-students@list.arizona.edu - List of grad students advised by me. Initially, this included only CS students (hence the name), but now has grown to include students from other departments.
 
 Students should have access to the following Google calendars:
 * "CLU Lab" - calendar for CLU events that apply to the entire lab, e.g., our reading group.
-* "Mihai's Individual Meetings" - calendar to schedule individual meetings with Mihai (see the Scheduling Meetings section).
+* "Mihai's Individual Meetings" - calendar to schedule individual meetings with me (see the Scheduling Meetings section).
 
-Mihai is supposed to give you access to these mailing lists and calendars. If you think you are missing any of these, let him know.
+I am supposed to give you access to these mailing lists and calendars. If you think you are missing any of these, let me know.
 
 
 # Logistics: Hardware and Software in the Lab
 
-Please see [this Wiki page](https://github.com/clulab/clulab/wiki/Lab-Servers) and [this one](https://github.com/clulab/clulab/wiki/FAQ) for information on our lab's research servers and how to use them. Email Mihai to get an account on the three research machines: amy, jenny, and clara. As an UA student, you also have access to the university's high-performance cluster (HPC). Please see https://public.confluence.arizona.edu/display/UAHPC/HPC+Documentation for more information.
+Please see [this Wiki page](https://github.com/clulab/clulab/wiki/Lab-Servers) and [this one](https://github.com/clulab/clulab/wiki/FAQ) for information on our lab's research servers and how to use them. Email me to get an account on the three research machines: amy, jenny, and clara. As an UA student, you also have access to the university's high-performance cluster (HPC). Please see https://public.confluence.arizona.edu/display/UAHPC/HPC+Documentation for more information.
 
-The CLU lab has a GitHub account here: https://github.com/clulab. Ask Mihai to give you read-write access to it. The philosophy of the faculty in the CLU lab is that all software should be open-source and shared between all people in the lab (and the wider NLP community). As such, we highly encourage you to use this organization for your software development. A few important repositories in this organization are:
+The CLU lab has a GitHub account here: https://github.com/clulab. Ask me to give you read-write access to it. The philosophy of the faculty in the CLU lab is that all software should be open-source and shared between all people in the lab (and the wider NLP community). As such, we highly encourage you to use this organization for your software development. A few important repositories in this organization are:
 * [processors](https://github.com/clulab/processors) - Library for generic NLP utilities, e.g., part-of-speech tagging, parsing, semantic role labeling. This library also includes [Odin](https://arxiv.org/pdf/1509.07513.pdf), our rule-based framework. 
 * [research](https://github.com/clulab/research) - Repository for research ideas that may or may not work. Create a new folder in this repo for things you would like to try, but you are not sure they will amount to much. If they end up growing into serious projects, we usually create separate repos at that point.
-* [releases](https://github.com/clulab/releases) - Library of code releases associated with publications. Mihai asks that a copy of the stable version of the software that you published be stored here, for easier access and reproducibility. 
+* [releases](https://github.com/clulab/releases) - Library of code releases associated with publications. I ask that a copy of the stable version of the software that you published be stored here, for easier access and reproducibility. 
 
 
 # Scheduling Meetings
 
-In general, Mihai does not have a fixed weekly schedule for individual meetings. This is for two reasons: (a) his schedule changes too much, and (b) most students benefit from the flexibility. For this reason, it is the responsibility of the students to schedule their individual meetings. This can be done by booking a slot in the calendar named "Mihai's Individual Meetings" in the blocks also marked as "Mihai's Individual Meetings." These blocks also indicate if he is available in person, remotely, or both. Mihai will add blocks for the coming week the weekend before. 
+In general, I do not have a fixed weekly schedule for individual meetings. This is for two reasons: (a) his schedule changes too much, and (b) most students benefit from the flexibility. For this reason, it is the responsibility of the students to schedule their individual meetings. This can be done by booking a slot in the calendar named "Mihai's Individual Meetings" in the blocks also marked as "Mihai's Individual Meetings." These blocks also indicate if I am available in person, remotely, or both. I will add blocks for the coming week the weekend before. 
 
 For example, here is a block that has been divided into 4 individual meeting slots:
 
 ![Calendar example](http://surdeanu.cs.arizona.edu/mihai/calex.png)
 
-Please do not book a meetings outside of these blocks. If you can't find an available slot, email Mihai, and he will find a time (usually within 24h). 
+Please do not book a meetings outside of these blocks. If you can't find an available slot, email me, and I will find a time (usually within 24h). 
 
 Booking a meeting is a commitment. Please be there and be on time. You can of course cancel meetings, but please do it as much in advance as possible. 
 
 # Meeting Structure
 
-Mihai prefers meetings structured along [Agile principles](https://fellow.app/blog/meetings/agile-meetings-comprehensive-guide-for-leaders/). That is, most meetings should follow this agenda:
+I prefer structuring meetings along [Agile principles](https://fellow.app/blog/meetings/agile-meetings-comprehensive-guide-for-leaders/). That is, most meetings should follow this agenda:
 * What did you accomplish since the last time we met?
 * What is on your to-do list for next time?
 * Is there anything blocking your progress?
@@ -47,11 +49,11 @@ Mihai prefers meetings structured along [Agile principles](https://fellow.app/bl
 
 # On Criticism
 
-It is inevitable that research directions are criticized by your advisor during meetings. However, please keep in mind that this is not criticism on _you_. Your advisor (as well as the rest of the department) believes in you, and wants you to succeed. However, ideas should be criticized for at least two reasons:
+It is inevitable that research directions are criticized by your advisor during meetings. However, please keep in mind that this is not criticism on _you_. I (as well as the rest of the department) believe in you, and want you to succeed. However, ideas should be criticized for at least two reasons:
 * The PhD is an environment where ideas can fail safely. Nevertheless, it is important to fail quickly, so you can hopefully converge on a successful idea that leads to publication quickly. 
 * We do not want you to be blindsided by insincere positive comments when you hit the job market. It is your advisor's job to make sure that you are prepared for real jobs, some of which do not have the safety net that the PhD offers.
 
-It is likely that your advisor has been around the block more than you so you should listen to their observations. However, it does not mean that your advisor is always right. You are more than welcome to bring counter arguments to the discussion! Respectful disagreements very often lead to better ideas.
+It is likely that I have been around the block more than you so you should listen to my observations. However, it does not mean that I am always right. You are more than welcome to bring counter arguments to the discussion! Respectful disagreements very often lead to better ideas.
 
 # What Makes a Good PhD?
 
@@ -76,6 +78,17 @@ To the above I would add that you have to take care of your mental health. Resea
 Lastly, do not compare your PhD against others (see below for details)! Everybody learns and progresses differently. 
 
 
-# Requirements for PhD Graduation
+# Requirements for the PhD Dissertation
+
+In general, my requirements for a PhD dissertation are that it should contain work equivalent to three publications in solid conferences. This should be work that you "own," i.e., you are the first author on these publications.
+
+However, these general requirements deserve clarification:
+* People organize their work differently: some students prefer to package their work in shorter and more focused conference papers. Some prefer the longer format offered by journal publications. For this reason, the work included in the dissertation may be organized in different ways for submission: three conference papers, two journal papers, one journal papers and several conference papers, etc.
+* The work included in the dissertation should be submitted to good venues, but not necessarily accepted. We do not fully control the latter part of the process, so it is unfair to enforce it on students. As long as I agree that the work has high-enough quality for a good NLP venue, you are Ok. To understand if a conference is respectable, you can use the [CORE Conference Portal](http://portal.core.edu.au/conf-ranks/). Similarly, the [CORE Journal Portal](http://portal.core.edu.au/jnl-ranks/) provides rankings of computer science journals. In general, A and A* venues are great. B and C are just Ok.  
+* You have to drive the work that goes on in your dissertation. Typically, this means that you are the first author on the papers generated from your dissertation. Having said that, I encourage collaborations, which normally lead to co-authorship on the respective publications. If you are not the first author on a publication, you can use the part you contributed in your dissertation, but cannot claim the whole paper.
+
+
+
+
 
 
