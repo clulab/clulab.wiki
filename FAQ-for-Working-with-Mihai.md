@@ -8,7 +8,7 @@ New students should be signed up for the following mailing lists:
 * clulab@list.arizona.edu - List for all people in the lab, including students, staff, and faculty.
 * nlp-read@list.arizona.edu - List for people interested in our NLP reading group. This includes many people outside of the lab, the university, and even the country.
 * clulab-students@list.arizona.edu - List of all students in the lab. This includes students advised by any of the faculty in the lab. No faculty or staff allowed.
-* mihais-cs-students@list.arizona.edu - List of grad students advised by me. Initially, this included only CS students (hence the name), but now has grown to include students from other departments.
+* mihais-cs-students@list.arizona.edu - List of grad students advised by me. Initially, this included only CS students (hence the name), but has since grown to include students from other departments.
 
 Students should have access to the following Google calendars:
 * "CLU Lab" - calendar for CLU events that apply to the entire lab, e.g., our reading group.
