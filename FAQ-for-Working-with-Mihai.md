@@ -51,7 +51,7 @@ I prefer structuring meetings along [Agile principles](https://fellow.app/blog/m
 
 It is inevitable that research directions are criticized by your advisor during meetings. However, please keep in mind that this is not criticism on _you_. I (as well as the rest of the department) believe in you, and want you to succeed. However, ideas should be criticized for at least two reasons:
 * The PhD is an environment where ideas can fail safely. Nevertheless, it is important to fail quickly, so you can hopefully converge on a successful idea that leads to publication quickly. 
-* We do not want you to be blindsided by insincere positive comments when you hit the job market. It is your advisor's job to make sure that you are prepared for real jobs, some of which do not have the safety net that the PhD offers.
+* I do not want you to be blindsided by insincere positive comments when you hit the job market. It is your advisor's job to make sure that you are prepared for real jobs, some of which do not have the safety net that the PhD offers.
 
 It is likely that I have been around the block more than you so you should listen to my observations. However, it does not mean that I am always right. You are more than welcome to bring counter arguments to the discussion! Respectful disagreements very often lead to better ideas.
 
