@@ -29,7 +29,7 @@ The CLU lab has a GitHub account here: https://github.com/clulab. Ask me to give
 
 # Scheduling Meetings
 
-In general, I do not have a fixed weekly schedule for individual meetings. This is for two reasons: (a) his schedule changes too much, and (b) most students benefit from the flexibility. For this reason, it is the responsibility of the students to schedule their individual meetings. This can be done by booking a slot in the calendar named "Mihai's Individual Meetings" in the blocks also marked as "Mihai's Individual Meetings." These blocks also indicate if I am available in person, remotely, or both. I will add blocks for the coming week the weekend before. 
+In general, I do not have a fixed weekly schedule for individual meetings. This is for two reasons: (a) my schedule changes too much from week to week, and (b) most students benefit from the flexibility. For this reason, it is the responsibility of the students to schedule their individual meetings. This can be done by booking a slot in the calendar named "Mihai's Individual Meetings" in the blocks also marked as "Mihai's Individual Meetings." These blocks also indicate if I am available in person, remotely, or both. I will add blocks for the coming week the weekend before. 
 
 For example, here is a block that has been divided into 4 individual meeting slots:
 
