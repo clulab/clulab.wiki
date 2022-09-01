@@ -2,7 +2,7 @@ This document aims to answer common questions that incoming PhD/MS students have
 
 The document is written by Mihai, so "I"/"me" means Mihai.
 
-# Logistics: Mailing Lists and Calendars
+# Mailing Lists and Calendars
 
 New students should be signed up for the following mailing lists:
 * clulab@list.arizona.edu - List for all people in the lab, including students, staff, and faculty.
@@ -17,7 +17,7 @@ Students should have access to the following Google calendars:
 I am supposed to give you access to these mailing lists and calendars. If you think you are missing any of these, let me know.
 
 
-# Logistics: Hardware and Software in the Lab
+# Hardware and Software in the Lab
 
 Please see [this Wiki page](https://github.com/clulab/clulab/wiki/Lab-Servers) and [this one](https://github.com/clulab/clulab/wiki/FAQ) for information on our lab's research servers and how to use them. Email me to get an account on the three research machines: amy, jenny, and clara. As an UA student, you also have access to the university's high-performance cluster (HPC). Please see https://public.confluence.arizona.edu/display/UAHPC/HPC+Documentation for more information.
 
@@ -54,6 +54,12 @@ It is inevitable that research directions are criticized by your advisor during 
 * I do not want you to be blindsided by insincere positive comments when you hit the job market. It is your advisor's job to make sure that you are prepared for real jobs, some of which do not have the safety net that the PhD offers.
 
 It is likely that I have been around the block more than you so you should listen to my observations. However, it does not mean that I am always right. You are more than welcome to bring counter arguments to the discussion! Respectful disagreements very often lead to better ideas.
+
+# Admitting what You Do Not Know
+
+Natural language processing is heavily inter-disciplinary. It covers computer science, linguistics, math, engineering. Thus, it is practically impossible for anybody (myself included!) to know everything needed for NLP research. Please do not be afraid to tell me that you don't know or understand something! If you tell me, I can try to help. If I don't know what you don't know, there is no way for me to help you.
+
+Some of the questions you might have are probably answered in our ["Deep Learning for Natural Language Processing: A Gentle Introduction"](http://clulab.cs.arizona.edu/gentlenlp.php) book.
 
 # What Makes a Good PhD?
 
