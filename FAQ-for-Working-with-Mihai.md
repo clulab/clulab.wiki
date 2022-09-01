@@ -1,6 +1,6 @@
 This document aims to answer common questions that incoming PhD/MS students have about working with Mihai. 
 
-The document is written by Mihai, so "I"/"me" means him; "we" means the computer science department. 
+The document is written by Mihai, so "I"/"me" means Mihai.
 
 # Logistics: Mailing Lists and Calendars
 
