@@ -57,7 +57,7 @@ It is likely that I have been around the block more than you so you should liste
 
 # Admitting what You Do not Know
 
-Natural language processing is heavily inter-disciplinary. It covers computer science, linguistics, math, engineering. Thus, it is practically impossible for anybody (myself included!) to know everything needed for NLP research. Please do not be afraid to tell me that you don't know or understand something! If you tell me, I can try to help. If I don't know what you don't know, there is no way for me to help you.
+Natural language processing is heavily inter-disciplinary. It covers computer science, linguistics, math, engineering. Thus, it is practically impossible for anybody (myself included!) to know everything needed for NLP research. Please do not be afraid to tell me that you don't know or understand something! If I don't know what you don't know, there is no way for me to help you.
 
 Some of the questions you might have are probably answered in our ["Deep Learning for Natural Language Processing: A Gentle Introduction"](http://clulab.cs.arizona.edu/gentlenlp.php) book.
 
