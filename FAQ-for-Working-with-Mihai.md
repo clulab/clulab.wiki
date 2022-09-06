@@ -1,6 +1,7 @@
 This document aims to answer common questions that incoming PhD/MS students have about working with Mihai. 
 
-The document is written by Mihai, so "I"/"me" means Mihai.
+The document is written by Mihai, so "I"/"me" means Mihai. 
+(I thank Becky Sharp for feedback!)
 
 # Mailing Lists and Calendars
 
