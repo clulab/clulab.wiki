@@ -15,6 +15,8 @@ All students should be subscribed to the following mailing lists and calendars:
 * clulab-students@list.arizona.edu - List of all students in the lab. This includes students advised by any of the faculty in the lab. No faculty or staff allowed.
 * [CLU Lab Calendar](https://calendar.google.com/calendar/embed?src=nr0hgcuq44rq3gc3cuj2em3ajo%40group.calendar.google.com&ctz=America%2FPhoenix) - calendar for CLU events that apply to the entire lab, e.g., our reading group.
 
+If you are missing any of these accounts or subscriptions, let me know and I will get you set up.
+
 # Progress
 
 Every week, students should report what research they have completed, and what research they plan to do next on the [#weekly-progress](https://clunlp.slack.com/archives/C018V1PLS6T) channel in the CLU NLP Slack.
