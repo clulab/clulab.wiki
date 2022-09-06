@@ -1,0 +1,32 @@
+This document aims to answer common questions that incoming PhD/MS students have about working with Steve. 
+
+The document is written by Steve, so "I"/"me" means Steve.
+
+# Accounts
+
+All students should have accounts on:
+* [The CLU lab Slack](https://clunlp.slack.com/) - Slack workspace for all people in the lab, including students, staff, and faculty.
+* [The CLU lab GitHub organization](https://github.com/clulab) - All your software development should be done within this organization. If you need a new repository created (e.g., because your work does not fit within any of the existing repositories), let me know and I will create one for you.
+* [High-performance computing (HPC)](https://public.confluence.arizona.edu/display/UAHPC) - Follow the instructions to [Request Sponsorship](https://public.confluence.arizona.edu/display/UAHPC/Account+Creation) from me, and I will add you to our group.
+
+All students should be subscribed to the following mailing lists and calendars:
+* clulab@list.arizona.edu - List for all people in the lab, including students, staff, and faculty.
+* nlp-read@list.arizona.edu - List for people interested in our NLP reading group. This includes many people outside of the lab, the university, and even the country.
+* clulab-students@list.arizona.edu - List of all students in the lab. This includes students advised by any of the faculty in the lab. No faculty or staff allowed.
+* [CLU Lab Calendar](https://calendar.google.com/calendar/embed?src=nr0hgcuq44rq3gc3cuj2em3ajo%40group.calendar.google.com&ctz=America%2FPhoenix) - calendar for CLU events that apply to the entire lab, e.g., our reading group.
+
+# Progress
+
+Every week, students should report what research they have completed, and what research they plan to do next on the [#weekly-progress](https://clunlp.slack.com/archives/C018V1PLS6T) channel in the CLU NLP Slack.
+
+# Meetings
+
+Students should meet individually with me every 1-2 weeks. I do not have a fixed weekly schedule for individual meetings as my schedule changes too much from week to week. It is the responsibility of the student to schedule individual meetings by booking slots on [my Trellis calendar](https://ua-trellis.force.com/uastudent/s/advisor-calendar?NetId=bethard). 
+
+Most meetings should follow the agenda:
+* What did you accomplish since the last time we met?
+* What is on your to-do list for next time?
+* Is there anything blocking your progress?
+* What can I do to help?
+
+
