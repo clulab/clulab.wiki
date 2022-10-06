@@ -94,6 +94,17 @@ However, these general requirements deserve clarification:
 * The work included in the dissertation should be submitted to good venues, but not necessarily accepted. We do not fully control the latter part of the process, so it is unfair to enforce it on students. As long as I agree that the work has high-enough quality for a good NLP venue, you are Ok. To understand how conferences are ranked, you can use the [CORE Conference Portal](http://portal.core.edu.au/conf-ranks/). Similarly, the [CORE Journal Portal](http://portal.core.edu.au/jnl-ranks/) provides rankings of computer science journals. In general, A and A* venues are great. B and C are just Ok.  
 * You have to drive the work that goes on in your dissertation. Typically, this means that you are the first author on the papers generated from this work. Having said that, I encourage collaborations, which normally lead to co-authorship on the respective publications. If you are not the first author on a publication, you can use the part you contributed in your dissertation, but cannot claim the whole paper.
 
+# How Are PhD Students Evaluated in the CS Department?
+
+PhD students are evaluated by the department at the end of each semester. The result of this process is either a Satisfactory (SAT) or Unsatisfactory (UNSAT) evaluation. Students who have UNSAT evaluations in two consecutive semesters have to leave the program. 
+
+The evaluation process proceeds as follows:
+- TODO
+
+# What Happens if I Do not Complete My PhD?
+
+TODO 
+
 
 
 
