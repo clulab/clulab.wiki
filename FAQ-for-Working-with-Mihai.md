@@ -98,11 +98,21 @@ However, these general requirements deserve clarification:
 
 PhD students are evaluated by the department at the end of each semester. The result of this process is either a Satisfactory (SAT) or Unsatisfactory (UNSAT) evaluation. Students who have UNSAT evaluations in two consecutive semesters have to leave the program. 
 
-The evaluation process proceeds as follows:
-- TODO
+In general, students are evaluated based on three criteria:
+- Maintaining the minimum GPA required by the Graduate College;
+- Performing the tasks that are part of their TA/RAship;
+- Performing research that has the potential to become a dissertation.
+
+In the first semesters, the weight assigned to the last criterion is lower because the overhead of starting a PhD is high, e.g., you have to take courses, you have to adjust to being a TA or RA, etc. However, I expect all students that work with me to engage with research that is potentially publishable from the first semester. Of course, the amount of work you invest in research will be smaller in the first semesters due to the other tasks you have to work on as a PhD student. But you need to commit some time to research every week. To extrapolate what Gichin Funakoshi said about karate: Research is ["like boiling water; without constant heat, it eventually returns to its tepid state."](https://www.karatebyjesse.com/kyudo-mugen-karate-is-like-boiling-water/)
+
+The importance assigned to the above criteria change starting with the fifth semester, when PhD students have to show the ability to drive research on their own (see also the department's requirements for the fifth semester portfolio). Because this evaluation may be subjective, the evaluation process is as follows:
+- The advisor provides an update on the student's research work in front of all faculty;
+- The advisor leaves the room and more discussion happens between the remaining faculty; and
+- Lastly, a vote is tallied between all faculty _excluding the student's advisor_.
 
 # What Happens if I Do not Complete My PhD?
 
+Not everybody who starts a PhD will complete it. 
 TODO 
 
 
