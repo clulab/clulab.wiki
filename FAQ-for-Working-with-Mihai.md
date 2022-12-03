@@ -109,14 +109,17 @@ The importance assigned to the above criteria change starting with the fifth sem
 
 To avoid subjectivity in these evaluations, the entire department votes on evaluation results for: (a) all intermediate milestones, i.e., 5th semester portfolio and comprehensive exams, and (b) any time an UNSAT is recommended by the graduate affairs committee (GAC). In particular, the following process is followed in a dedicated faculty meeting:
 - The GAC recommends an evaluation result that takes into account feedback from the student's advisor and other faculty that interacted with the student;
-- The recommendation is discussed with all faculty in a faculty meeting;
+- The recommendation is discussed with all faculty in the faculty meeting;
 - The advisor leaves the room and more discussion happens between the remaining faculty; and
 - Lastly, a vote is tallied between all faculty _excluding the student's advisor_.
 
 # What Happens if I Do not Complete My PhD?
 
-Not everybody who starts a PhD will complete it. 
-TODO 
+Not everybody who starts a PhD will complete it. Deciding to stop your PhD is a major decision that is often very painful. Most students have committed considerable time to their PhD. In many cases, part of their identity becomes associated with doing a PhD (and planning for the corresponding future). So, I definitely understand that this decision is extremely difficult to make. However, if it gets to the stage where you, me, or both of us observe that is not working out, it is better to stop after _k_ years than continuing for _n_ years, where _n_ >> _k_, and still not graduating. 
+
+Note that completing a PhD is _not_ correlated with your intelligence and your value as a human being, but with the traits identified by [Ronald Azuma](https://www.ronaldazuma.com) as important, e.g., initiative, tenacity, flexibility (see "What Makes a Good PhD" above). Ultimately, these traits kick in only if you are passionate about what you are working on and research in general. This is a question that you have to answer for yourself.
+
+Students who stop a PhD before completing it can still obtain a MS in CS (if you don't have one already). This is because the coursework for the PhD is almost identical with the MS coursework. Thus, a good time to re-evaluate your decision to commit 2+ years to completing a dissertation is after you complete the MS requirements. 
 
 
 
