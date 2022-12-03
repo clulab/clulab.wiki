@@ -107,7 +107,7 @@ In the first semesters, the weight assigned to the last criterion is lower becau
 
 The importance assigned to the above criteria change starting with the fifth semester, when PhD students have to show the ability to drive research on their own (see also the department's requirements for the fifth semester portfolio). 
 
-To avoid subjectivity in these evaluations, the entire department votes on evaluation results for: (a) all intermediate milestones, i.e., 5th semester portfolio and comprehensive exams, and (b) any time an UNSAT is recommended by the graduate affairs committee (GAC). In particular, the process is the following:
+To avoid subjectivity in these evaluations, the entire department votes on evaluation results for: (a) all intermediate milestones, i.e., 5th semester portfolio and comprehensive exams, and (b) any time an UNSAT is recommended by the graduate affairs committee (GAC). In particular, the following process is followed in a dedicated faculty meeting:
 - The GAC recommends an evaluation result that takes into account feedback from the student's advisor and other faculty that interacted with the student;
 - The recommendation is discussed with all faculty in a faculty meeting;
 - The advisor leaves the room and more discussion happens between the remaining faculty; and
