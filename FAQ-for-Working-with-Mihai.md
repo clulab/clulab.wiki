@@ -77,6 +77,8 @@ On this topic, I will first quote from a few smart people I respect and try to e
 
 [Ronald Azuma](https://www.ronaldazuma.com) identifies the following traits as most important for a successful PhD in his famous ["So Long and Thanks for the Ph.D.!”](http://www.cs.unc.edu/~azuma/hitch4.html) essay: **initiative, tenacity, flexibility**, interpersonal skills, organizational skills, etc. Note that the first three are initiative, tenacity, and flexibility. Not your programming or math skills. All these are learnable if you have the initiative and tenacity. But the probability of completing your PhD goes down considerably without these fundamental traits. 
 
+[Eugene Vinitsky](http://eugenevinitsky.github.io) list his expectations for his PhD students [in this document](http://eugenevinitsky.github.io/posts/expectation_setting.html). I generally agree with his points, with the exception that I do not expect first-semester students to commit 15--20 hours/week on research due to course and TAship/RAship overhead. (Unless your research is included in the RAship.)
+
 To the above I would add that you have to take care of your mental health. Research is hard on all of us: there will be days when nothing works; you will receive paper rejections, etc. To manage all this, you have to learn how to disconnect from work. To this end:
 - Try to find a hobby that is not related to your work;
 - Go to the gym, or do other physical activity;
