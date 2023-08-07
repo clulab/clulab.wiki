@@ -31,4 +31,6 @@ Most meetings should follow the agenda:
 * Is there anything blocking your progress?
 * What can I do to help?
 
+# Response Times
 
+It may take me as much as 24 hours to respond to emails or messages, and I am typically unable to respond at all on weekends.
