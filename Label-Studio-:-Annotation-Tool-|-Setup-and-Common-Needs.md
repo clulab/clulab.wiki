@@ -1,4 +1,5 @@
-**Author:** Enfa George (enfageorge@arizona.edu/gmail.com)
+Author : Enfa George <br>
+Contact : enfageorge@[arizona.edu|gmail.com]
 
 ## Table of Contents
 
