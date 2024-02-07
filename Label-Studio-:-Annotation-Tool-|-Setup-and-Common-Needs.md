@@ -1,6 +1,4 @@
-# Label Studio : Annotation Tool | Setup and Common Needs
-
-**Author:** Enfa George
+**Author:** Enfa George (enfageorge@arizona.edu/gmail.com)
 
 ## Table of Contents
 
