@@ -59,7 +59,7 @@ Follow these steps to set up Label Studio on your local machine. Instructions we
 
 3. **Enable Local File Storage:**
 
-    By default, local file storage is disabled in Label Studio. You probably want to backEnable it using:
+    By default, local file storage is disabled in Label Studio. You probably want to backup. Enable it using:
 
     ```bash
     export LABEL_STUDIO_LOCAL_FILES_SERVING_ENABLED=true
