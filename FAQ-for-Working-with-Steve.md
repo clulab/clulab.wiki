@@ -23,7 +23,7 @@ Every week, students should report what research they have completed, and what r
 
 # Meetings
 
-Students should meet individually with me every 1-2 weeks. I do not have a fixed weekly schedule for individual meetings as my schedule changes too much from week to week. It is the responsibility of the student to schedule individual meetings by booking slots on [my Trellis calendar](https://ua-trellis.force.com/uastudent/s/advisor-calendar?NetId=bethard). 
+Students should meet individually with me every 1-2 weeks. I do not have a fixed weekly schedule for individual meetings as my schedule changes too much from week to week. It is the responsibility of the student to schedule individual meetings by booking slots on [my Google calendar](https://calendar.app.google/avE9CD4Htto4JjNA6). 
 
 Most meetings should follow the agenda:
 * What did you accomplish since the last time we met?
