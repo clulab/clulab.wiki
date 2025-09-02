@@ -7,7 +7,7 @@ The document is written by Steve, so "I"/"me" means Steve.
 All doctoral, masters, and undergraduate students should have accounts on:
 * [The CLU lab Slack](https://clunlp.slack.com/) - Slack workspace for all people in the lab, including students, staff, and faculty.
 * [The CLU lab GitHub organization](https://github.com/clulab) - All your software development should be done within this organization. If you need a new repository created (e.g., because your work does not fit within any of the existing repositories), let me know and I will create one for you.
-* [High-performance computing (HPC)](https://public.confluence.arizona.edu/display/UAHPC) - Follow the instructions to [Request Sponsorship](https://public.confluence.arizona.edu/display/UAHPC/Account+Creation) from me, and I will add you to our group.
+* [High-performance computing (HPC)](https://hpcdocs.hpc.arizona.edu/) - Follow the instructions to [Register an account as a student](https://hpcdocs.hpc.arizona.edu/registration_and_access/account_creation/), enter my email as the sponsor's email address, and I will add you to our group.
 
 All doctoral students should be subscribed to the following mailing lists and calendars:
 * nlp-read@list.arizona.edu - List for people interested in our NLP reading group. This includes many people outside of the lab, the university, and even the country.
