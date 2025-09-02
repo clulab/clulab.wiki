@@ -23,7 +23,7 @@ Every week, students should report what research they have completed, and what r
 
 # Meetings
 
-Students should meet individually with me every 1-2 weeks. I do not have a fixed weekly schedule for individual meetings as my schedule changes too much from week to week. It is the responsibility of the student to schedule individual meetings by booking slots on [my Google calendar](https://calendar.app.google/avE9CD4Htto4JjNA6). 
+Students should meet individually with me every week. I will generally book a half hour weekly meeting with each student. If that is insufficient time in a given week, it is the responsibility of the student to schedule additional meetings by booking slots on [my Google calendar](https://calendar.app.google/iWWQqkmkoZZPEjy5A). 
 
 Most meetings should follow the agenda:
 * What did you accomplish since the last time we met?
