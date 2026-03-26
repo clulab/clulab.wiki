@@ -1,4 +1,4 @@
-This document aims to answer common questions that incoming PhD/MS students have about working with Steve. 
+This document aims to answer common questions that incoming students have about working with Steve. 
 
 The document is written by Steve, so "I"/"me" means Steve.
 
