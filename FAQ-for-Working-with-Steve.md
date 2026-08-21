@@ -12,8 +12,6 @@ All doctoral, masters, and undergraduate students should have accounts on:
 
 All doctoral students should be subscribed to the following mailing lists and calendars:
 * nlp-read@list.arizona.edu - List for people interested in our NLP reading group. This includes many people outside of the lab, the university, and even the country.
-* clulab@list.arizona.edu - List for all people in the lab, including students, staff, and faculty.
-* clulab-students@list.arizona.edu - List of all students in the lab. This includes students advised by any of the faculty in the lab. No faculty or staff allowed.
 * [CLU Lab Calendar](https://calendar.google.com/calendar/embed?src=nr0hgcuq44rq3gc3cuj2em3ajo%40group.calendar.google.com&ctz=America%2FPhoenix) - calendar for CLU events that apply to the entire lab, e.g., our reading group.
 
 If you are missing any of these accounts or subscriptions, let me know and I will get you set up.
